@@ -2,8 +2,27 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>🎬 يوستينا • 27 • تجربة سينمائية تفاعلية 💖</title>
+    <meta name="description" content="كل سنة وإنتِ طيبة يا يوستينا ❤️ افتحي هديتك وعيشي رحلة الذكريات واطفي الشموع 🕯️">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+    <meta property="og:site_name" content="يوستينا • 27">
+    <meta property="og:url" content="https://tota.site.je/gh/">
+    <meta property="og:title" content="💖 يوستينا • 27 • كل سنة وإنتِ طيبة">
+    <meta property="og:description" content="كل سنة وإنتِ طيبة يا يوستينا ❤️ افتحي هديتك وعيشي رحلة الذكريات واطفي الشموع 🕯️">
+    <meta property="og:image" content="https://tota.site.je/gh/preview-youstina.jpg">
+    <meta property="og:image:secure_url" content="https://tota.site.je/gh/preview-youstina.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="يوستينا • 27">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="💖 يوستينا • 27 • كل سنة وإنتِ طيبة">
+    <meta name="twitter:description" content="كل سنة وإنتِ طيبة يا يوستينا ❤️ افتحي هديتك وعيشي رحلة الذكريات واطفي الشموع 🕯️">
+    <meta name="twitter:image" content="https://tota.site.je/gh/preview-youstina.jpg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;700;800&family=Cairo:wght@300;400;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=Italiana&display=swap" rel="stylesheet">
@@ -13,79 +32,6 @@
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
 
 <style>
-.slot-row {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: clamp(10px, 2.5vw, 22px);
-    margin-bottom: 44px;
-    direction: ltr;
-    flex-wrap: nowrap;
-    padding: 0 12px;
-    max-width: 100%;
-}
-.slot-box {
-    width: clamp(90px, 18vw, 140px);
-    height: clamp(105px, 21vw, 158px);
-    background: linear-gradient(160deg, #220535 0%, #0e0118 100%);
-    border: 2px solid rgba(212,175,55,0.5);
-    border-radius: 20px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    overflow: visible;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.9), 0 0 30px rgba(212,175,55,0.15), inset 0 1px 0 rgba(255,255,255,0.08);
-    flex-shrink: 0;
-}
-.slot-box::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0;
-    height: 40%;
-    background: linear-gradient(180deg, rgba(255,255,255,0.1) 0%, transparent 100%);
-    pointer-events: none;
-    border-radius: 20px 20px 0 0;
-}
-.slot-num {
-    font-family: var(--font-en);
-    font-size: clamp(2.4rem, 6vw, 4.2rem);
-    font-weight: 900;
-    color: var(--gold-pure);
-    text-shadow: 0 0 20px rgba(212,175,55,0.6);
-    line-height: 1;
-    transition: color 0.4s ease, text-shadow 0.4s ease;
-    white-space: nowrap;
-}
-.slot-num.locked {
-    color: #ffffff;
-    text-shadow: 0 0 30px rgba(255,255,255,0.9), 0 0 60px var(--gold-pure);
-}
-.slot-label {
-    font-family: var(--font-ar);
-    font-size: clamp(0.7rem, 1.6vw, 0.85rem);
-    font-weight: 600;
-    color: rgba(255,255,255,0.6);
-    letter-spacing: 1px;
-    margin-top: 8px;
-}
-.slot-divider {
-    font-family: var(--font-en);
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    color: var(--rose-muted);
-    opacity: 0.6;
-    margin-bottom: 16px;
-    flex-shrink: 0;
-}
-/* ── Year slot box: wider + smaller font to fit 4 digits perfectly ── */
-.slot-box.slot-year {
-    width: clamp(160px, 30vw, 230px);
-}
-.slot-box.slot-year .slot-num {
-    font-size: clamp(1.9rem, 5vw, 3.4rem);
-    letter-spacing: -1px;
-}
-
 /* ═══════════════════════════════════════════════════════════
    CONFIG — Luxury Cinematic Color System
 ═══════════════════════════════════════════════════════════ */
@@ -103,8 +49,8 @@
     --rose-whisper:  #f7a8b8;
     --cream:         #faf7f2;
     --text-primary:  #ffffff;
-    --text-soft:     rgba(255,255,255,0.82);
-    --text-muted:    rgba(255,255,255,0.55);
+    --text-soft:     rgba(255,255,255,0.86);
+    --text-muted:    rgba(255,255,255,0.62);
     --font-ar:       'Cairo', 'Alexandria', sans-serif;
     --font-en:       'Cinzel Decorative', serif;
     --font-lux:      'Italiana', serif;
@@ -132,6 +78,17 @@ body {
     position: relative;
     user-select: none;
 }
+body.intro-locked {
+    overflow: hidden;
+    height: 100svh;
+}
+:focus-visible {
+    outline: 2px solid var(--gold-pure);
+    outline-offset: 4px;
+}
+button {
+    font-family: inherit;
+}
 
 /* ═══════════════════════════════════════════════════════════
    FILM GRAIN OVERLAY
@@ -139,9 +96,9 @@ body {
 .film-grain {
     position: fixed;
     inset: 0;
-    z-index: 999998;
+    z-index: 999990;
     pointer-events: none;
-    opacity: 0.035;
+    opacity: 0.032;
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
     animation: grainShift 0.15s steps(1) infinite;
 }
@@ -154,7 +111,7 @@ body {
 }
 
 /* ═══════════════════════════════════════════════════════════
-   PROGRESS BAR (Cinematic Style)
+   PROGRESS BAR & SCENE COUNTER
 ═══════════════════════════════════════════════════════════ */
 #progressBar {
     position: fixed;
@@ -174,62 +131,67 @@ body {
     background: var(--gold-pure);
     box-shadow: 0 0 10px var(--gold-pure), 0 0 20px var(--gold-warm);
 }
-
-/* Scene Counter */
 #sceneCounter {
     position: fixed;
     top: 20px;
-    left: 28px;
-    z-index: 9000;
+    left: 24px;
+    z-index: 9995;
     font-family: var(--font-en);
-    font-size: 0.75rem;
-    color: rgba(212, 175, 55, 0.7);
+    font-size: 0.78rem;
+    color: rgba(212, 175, 55, 0.82);
     letter-spacing: 3px;
     pointer-events: none;
     opacity: 0;
     transition: opacity 0.5s ease;
+    background: rgba(10, 2, 18, 0.55);
+    border: 1px solid rgba(212, 175, 55, 0.22);
+    padding: 6px 14px;
+    border-radius: 999px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    direction: ltr;
 }
 #sceneCounter.visible { opacity: 1; }
 
 /* ═══════════════════════════════════════════════════════════
-   MAGIC CURSOR
+   MAGIC CURSOR (Fine Pointer Only)
 ═══════════════════════════════════════════════════════════ */
+.cursor-dot, .cursor-ring, .cursor-label {
+    opacity: 0;
+    pointer-events: none;
+    position: fixed;
+}
 .cursor-dot {
     width: 6px; height: 6px;
     background: var(--rose-bright);
     border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
     z-index: 999999;
     transform: translate(-50%, -50%);
-    transition: background 0.3s ease;
+    transition: opacity 0.25s ease, background 0.3s ease;
 }
 .cursor-ring {
     width: 36px; height: 36px;
     border: 1.5px solid rgba(212, 175, 55, 0.7);
     border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
     z-index: 999998;
     transform: translate(-50%, -50%);
-    transition: width 0.35s ease, height 0.35s ease, border-color 0.35s ease, background 0.3s ease;
+    transition: opacity 0.25s ease, width 0.35s ease, height 0.35s ease, border-color 0.35s ease, background 0.3s ease;
 }
+.cursor-dot.active, .cursor-ring.active { opacity: 1; }
 .cursor-ring.hover {
-    width: 60px; height: 60px;
+    width: 58px; height: 58px;
     border-color: var(--gold-pure);
     background: rgba(212, 175, 55, 0.08);
 }
 .cursor-label {
-    position: fixed;
-    pointer-events: none;
     z-index: 999997;
-    font-family: var(--font-en);
-    font-size: 0.6rem;
-    letter-spacing: 2px;
+    font-family: var(--font-ar);
+    font-size: 0.72rem;
+    font-weight: 700;
     color: var(--gold-pure);
-    transform: translate(-50%, -50%) translateY(28px);
-    opacity: 0;
+    transform: translate(-50%, -50%) translateY(32px);
     transition: opacity 0.2s ease;
+    white-space: nowrap;
 }
 .cursor-label.visible { opacity: 1; }
 @media (pointer: coarse) {
@@ -243,59 +205,79 @@ body {
     position: fixed;
     top: 0; left: 0;
     width: 100vw; height: 100svh;
-    z-index: 1;
+    z-index: 2;
     pointer-events: none;
 }
 
 /* ═══════════════════════════════════════════════════════════
-   AMBIENT PHOTO BACKGROUNDS & ATMOSPHERE
+   AMBIENT PHOTO BACKGROUNDS & LAYERED AURORA ATMOSPHERE
 ═══════════════════════════════════════════════════════════ */
 .ambient-layer {
     position: fixed; inset: 0;
     z-index: 0;
     pointer-events: none;
     overflow: hidden;
+    background:
+        radial-gradient(ellipse 75% 55% at 82% 18%, rgba(123, 26, 56, 0.28) 0%, transparent 65%),
+        radial-gradient(ellipse 68% 58% at 16% 80%, rgba(74, 18, 112, 0.34) 0%, transparent 65%),
+        radial-gradient(ellipse 55% 45% at 50% 50%, rgba(212, 175, 55, 0.08) 0%, transparent 70%),
+        linear-gradient(165deg, #0b0314 0%, #06010a 48%, #10031c 100%);
+}
+.ambient-aurora {
+    position: absolute;
+    inset: -15%;
+    background:
+        radial-gradient(circle at 30% 30%, rgba(196, 82, 110, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 72% 65%, rgba(212, 175, 55, 0.12) 0%, transparent 48%),
+        radial-gradient(circle at 55% 20%, rgba(109, 40, 217, 0.15) 0%, transparent 45%);
+    filter: blur(42px);
+    animation: auroraDrift 22s ease-in-out infinite alternate;
+}
+@keyframes auroraDrift {
+    0%   { transform: translate(0, 0) scale(1); }
+    50%  { transform: translate(-2%, 3%) scale(1.06); }
+    100% { transform: translate(3%, -2%) scale(1.03); }
 }
 .ambient-bg {
     position: absolute;
     border-radius: 50%;
-    filter: blur(48px) brightness(0.75) saturate(0.7);
-    mask-image: radial-gradient(circle, rgba(0,0,0,0.95) 25%, transparent 70%);
-    -webkit-mask-image: radial-gradient(circle, rgba(0,0,0,0.95) 25%, transparent 70%);
+    filter: blur(56px) brightness(0.72) saturate(1.05);
+    mask-image: radial-gradient(circle, rgba(0,0,0,0.95) 20%, transparent 72%);
+    -webkit-mask-image: radial-gradient(circle, rgba(0,0,0,0.95) 20%, transparent 72%);
     background-size: cover;
     background-position: center;
     will-change: transform;
 }
 .ambient-bg-1 {
-    top: -10%; right: -5%;
-    width: clamp(380px, 45vw, 720px);
-    height: clamp(450px, 55vh, 880px);
+    top: -12%; right: -6%;
+    width: clamp(400px, 48vw, 760px);
+    height: clamp(460px, 58vh, 880px);
     background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg');
-    opacity: 0.14;
+    opacity: 0.22;
     animation: ambientFloat1 28s ease-in-out infinite alternate;
 }
 .ambient-bg-2 {
-    bottom: -12%; left: -6%;
-    width: clamp(380px, 45vw, 720px);
-    height: clamp(450px, 55vh, 880px);
+    bottom: -14%; left: -8%;
+    width: clamp(400px, 48vw, 760px);
+    height: clamp(460px, 58vh, 880px);
     background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(4).jpeg');
-    opacity: 0.12;
+    opacity: 0.2;
     animation: ambientFloat2 34s ease-in-out infinite alternate;
 }
 .ambient-bg-3 {
-    top: 40%; left: -10%;
-    width: clamp(300px, 35vw, 550px);
-    height: clamp(360px, 45vh, 650px);
+    top: 38%; left: -10%;
+    width: clamp(320px, 36vw, 560px);
+    height: clamp(380px, 46vh, 660px);
     background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.40%20PM.jpeg');
-    opacity: 0.09;
+    opacity: 0.14;
     animation: ambientFloat3 30s ease-in-out infinite alternate;
 }
 .ambient-bg-4 {
-    bottom: 30%; right: -8%;
-    width: clamp(320px, 38vw, 600px);
-    height: clamp(380px, 48vh, 700px);
+    bottom: 26%; right: -8%;
+    width: clamp(340px, 40vw, 620px);
+    height: clamp(400px, 50vh, 720px);
     background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM.jpeg');
-    opacity: 0.1;
+    opacity: 0.16;
     animation: ambientFloat1 32s ease-in-out infinite alternate-reverse;
 }
 @keyframes ambientFloat1 {
@@ -311,7 +293,6 @@ body {
     to   { transform: translate(40px, 45px) scale(1.06) rotate(4deg); }
 }
 
-/* Section atmospheric backdrop photos */
 .section-ambient-photo {
     position: absolute;
     inset: 0;
@@ -324,12 +305,44 @@ body {
     inset: 0;
     background-size: cover;
     background-position: center;
-    filter: blur(28px) brightness(0.5) saturate(0.8);
-    opacity: 0.08;
+    filter: blur(28px) brightness(0.45) saturate(0.8);
+    opacity: 0.1;
     mask-image: radial-gradient(ellipse at center, rgba(0,0,0,1) 20%, transparent 75%);
     -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,1) 20%, transparent 75%);
     transform: scale(1.08);
-    transition: transform 1.2s ease-out;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   SKIP INTRO BUTTON (Scenes 00 & 01)
+═══════════════════════════════════════════════════════════ */
+#skipIntroBtn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9997;
+    background: rgba(14, 2, 26, 0.78);
+    border: 1px solid rgba(212, 175, 55, 0.42);
+    color: rgba(255, 255, 255, 0.85);
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity 0.4s ease, transform 0.4s ease, border-color 0.25s ease, color 0.25s ease, visibility 0.4s;
+}
+#skipIntroBtn.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+#skipIntroBtn:hover {
+    border-color: var(--gold-pure);
+    color: var(--gold-pure);
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -337,14 +350,14 @@ body {
 ═══════════════════════════════════════════════════════════ */
 #filmOpening {
     position: fixed; inset: 0;
-    z-index: 9998;
+    z-index: 9996;
     background: #000000;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
     gap: 30px;
-    transition: opacity 1.5s cubic-bezier(0.16, 1, 0.3, 1), visibility 1.5s;
+    transition: opacity 1.1s cubic-bezier(0.16, 1, 0.3, 1), visibility 1.1s;
 }
 #filmOpening.fade-out {
     opacity: 0;
@@ -354,7 +367,7 @@ body {
 .cinematic-bar {
     position: absolute;
     left: 0; right: 0;
-    height: clamp(50px, 8vh, 90px);
+    height: clamp(44px, 7vh, 80px);
     background: #000;
     z-index: 2;
 }
@@ -365,28 +378,33 @@ body {
     text-align: center;
     position: relative;
     z-index: 3;
+    padding: 0 24px;
 }
 .film-line {
     font-family: var(--font-ar);
-    font-size: clamp(1.1rem, 3vw, 1.8rem);
-    font-weight: 300;
+    font-size: clamp(1.15rem, 3vw, 1.85rem);
+    font-weight: 400;
     color: rgba(255,255,255,0);
-    letter-spacing: 4px;
-    line-height: 2.5;
-    transition: color 1.2s ease;
+    letter-spacing: 1.5px;
+    line-height: 2.3;
+    transition: color 1s ease, transform 1s ease;
+    transform: translateY(10px);
 }
-.film-line.revealed { color: rgba(255,255,255,0.85); }
-.film-line.gold { color: rgba(212, 175, 55, 0); }
-.film-line.gold.revealed { color: rgba(212, 175, 55, 0.9); }
+.film-line.revealed {
+    color: rgba(255,255,255,0.88);
+    transform: translateY(0);
+}
+.film-line.gold { color: rgba(212, 175, 55, 0); font-weight: 700; }
+.film-line.gold.revealed { color: rgba(212, 175, 55, 0.95); }
 
 .film-ornament {
     font-family: var(--font-en);
-    font-size: 0.65rem;
+    font-size: 0.7rem;
     letter-spacing: 8px;
-    color: rgba(212, 175, 55, 0.4);
+    color: rgba(212, 175, 55, 0.5);
     margin-top: 16px;
     opacity: 0;
-    transition: opacity 1s ease 0.5s;
+    transition: opacity 1s ease 0.4s;
 }
 .film-ornament.revealed { opacity: 1; }
 
@@ -404,11 +422,13 @@ body {
     padding: 20px;
     opacity: 0;
     visibility: hidden;
+    pointer-events: none;
     transition: opacity 0.8s ease, visibility 0.8s;
 }
 #dateDecryptionStage.active {
     opacity: 1;
     visibility: visible;
+    pointer-events: all;
 }
 #dateDecryptionStage.fade-out {
     opacity: 0;
@@ -418,31 +438,105 @@ body {
 
 .decrypt-eyebrow {
     font-family: var(--font-en);
-    font-size: clamp(0.6rem, 1.5vw, 0.8rem);
+    font-size: clamp(0.62rem, 1.5vw, 0.8rem);
     letter-spacing: 6px;
-    color: rgba(212,175,55,0.7);
-    margin-bottom: 24px;
+    color: rgba(212,175,55,0.75);
+    margin-bottom: 18px;
     text-transform: uppercase;
 }
 .decrypt-name {
     font-family: var(--font-ar);
-    font-size: clamp(1.4rem, 4vw, 2.4rem);
+    font-size: clamp(1.35rem, 4vw, 2.3rem);
     font-weight: 700;
     color: var(--text-primary);
-    margin-bottom: 44px;
+    margin-bottom: 38px;
     text-align: center;
-    opacity: 0.9;
 }
 
-/* slot styles defined at top of stylesheet */
+.slot-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(8px, 2.2vw, 22px);
+    margin-bottom: 40px;
+    direction: ltr;
+    flex-wrap: nowrap;
+    padding: 0 10px;
+    max-width: 100%;
+}
+.slot-box {
+    width: clamp(82px, 18vw, 138px);
+    height: clamp(98px, 21vw, 154px);
+    background: linear-gradient(160deg, #220535 0%, #0e0118 100%);
+    border: 2px solid rgba(212,175,55,0.48);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.9), 0 0 30px rgba(212,175,55,0.14), inset 0 1px 0 rgba(255,255,255,0.08);
+    flex-shrink: 0;
+    transition: border-color 0.35s ease, transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.35s ease;
+}
+.slot-box.locked-box {
+    border-color: var(--gold-bright);
+    transform: scale(1.04);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.9), 0 0 36px rgba(212,175,55,0.38);
+}
+.slot-box::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 40%;
+    background: linear-gradient(180deg, rgba(255,255,255,0.1) 0%, transparent 100%);
+    pointer-events: none;
+    border-radius: 18px 18px 0 0;
+}
+.slot-num {
+    font-family: var(--font-en);
+    font-size: clamp(2.1rem, 6vw, 4rem);
+    font-weight: 900;
+    color: var(--gold-pure);
+    text-shadow: 0 0 20px rgba(212,175,55,0.6);
+    line-height: 1;
+    transition: color 0.4s ease, text-shadow 0.4s ease;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+.slot-num.locked {
+    color: #ffffff;
+    text-shadow: 0 0 28px rgba(255,255,255,0.9), 0 0 56px var(--gold-pure);
+}
+.slot-label {
+    font-family: var(--font-ar);
+    font-size: clamp(0.7rem, 1.6vw, 0.85rem);
+    font-weight: 600;
+    color: rgba(255,255,255,0.65);
+    margin-top: 8px;
+}
+.slot-divider {
+    font-family: var(--font-en);
+    font-size: clamp(1.8rem, 4.5vw, 3.2rem);
+    color: var(--rose-muted);
+    opacity: 0.6;
+    margin-bottom: 16px;
+    flex-shrink: 0;
+}
+.slot-box.slot-year {
+    width: clamp(142px, 32vw, 224px);
+}
+.slot-box.slot-year .slot-num {
+    font-size: clamp(1.75rem, 5vw, 3.3rem);
+    letter-spacing: -1px;
+}
 
 .decrypt-bar-wrap {
-    width: clamp(240px, 48vw, 420px);
+    width: clamp(240px, 52vw, 420px);
     height: 3px;
     background: rgba(255,255,255,0.08);
     border-radius: 3px;
     overflow: hidden;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 .decrypt-bar-fill {
     height: 100%;
@@ -453,9 +547,9 @@ body {
 }
 .decrypt-status {
     font-family: var(--font-ar);
-    font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+    font-size: clamp(0.92rem, 2.2vw, 1.1rem);
     font-weight: 600;
-    color: rgba(255,255,255,0.7);
+    color: rgba(255,255,255,0.75);
     text-align: center;
     min-height: 1.5em;
     transition: color 0.5s ease;
@@ -472,7 +566,7 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
-    padding: clamp(30px, 5vh, 60px) 24px;
+    padding: clamp(64px, 8vh, 80px) 24px clamp(36px, 6vh, 64px);
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -491,61 +585,64 @@ body {
 }
 
 .gift-top-badge {
-    background: rgba(212,175,55,0.08);
+    background: rgba(212,175,55,0.09);
     border: 1px solid rgba(212,175,55,0.4);
-    padding: 10px 30px;
+    padding: 10px 28px;
     border-radius: 50px;
     font-family: var(--font-en);
-    font-size: clamp(0.65rem, 1.5vw, 0.8rem);
+    font-size: clamp(0.62rem, 1.5vw, 0.8rem);
     letter-spacing: 4px;
-    color: rgba(212,175,55,0.8);
+    color: rgba(212,175,55,0.88);
     text-align: center;
+    direction: ltr;
 }
 .gift-main-text {
     text-align: center;
     pointer-events: none;
+    margin-top: auto;
+    margin-bottom: 24px;
 }
 .gift-headline {
     font-family: var(--font-ar);
     font-size: clamp(1.5rem, 4vw, 2.5rem);
-    font-weight: 700;
-    color: rgba(255,255,255,0.9);
-    margin-bottom: 12px;
-    letter-spacing: 1px;
+    font-weight: 800;
+    color: rgba(255,255,255,0.95);
+    margin-bottom: 10px;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.9);
 }
 .gift-subline {
     font-family: var(--font-ar);
-    font-size: clamp(0.9rem, 2.2vw, 1.15rem);
+    font-size: clamp(0.95rem, 2.2vw, 1.15rem);
     font-weight: 400;
-    color: rgba(255,255,255,0.5);
-    letter-spacing: 2px;
+    color: rgba(255,255,255,0.68);
 }
 .gift-cta {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    padding: 18px 48px;
-    background: transparent;
-    border: 1.5px solid rgba(212,175,55,0.6);
+    padding: 16px 46px;
+    background: rgba(14, 2, 26, 0.65);
+    border: 1.5px solid rgba(212,175,55,0.65);
     border-radius: 60px;
     font-family: var(--font-ar);
-    font-size: clamp(1rem, 2.5vw, 1.3rem);
+    font-size: clamp(1rem, 2.5vw, 1.28rem);
     font-weight: 700;
     color: var(--gold-pure);
     cursor: pointer;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    backdrop-filter: blur(10px);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     animation: subtlePulse 3s ease-in-out infinite;
 }
 .gift-cta:hover {
-    background: rgba(212,175,55,0.12);
+    background: rgba(212,175,55,0.16);
     border-color: var(--gold-pure);
     transform: scale(1.05) translateY(-3px);
-    box-shadow: 0 20px 50px rgba(0,0,0,0.6), 0 0 30px rgba(212,175,55,0.25);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.65), 0 0 30px rgba(212,175,55,0.3);
 }
 @keyframes subtlePulse {
     0%, 100% { box-shadow: 0 0 0 0 rgba(212,175,55,0); }
-    50%       { box-shadow: 0 0 0 8px rgba(212,175,55,0.08); }
+    50%       { box-shadow: 0 0 0 10px rgba(212,175,55,0.1); }
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -554,9 +651,13 @@ body {
 #scrollyContainer {
     position: relative;
     z-index: 10;
+    display: none;
     opacity: 0;
     visibility: hidden;
-    transition: opacity 1s ease, visibility 1s;
+    transition: opacity 0.9s ease, visibility 0.9s;
+}
+#scrollyContainer.mounted {
+    display: block;
 }
 #scrollyContainer.active {
     opacity: 1;
@@ -571,19 +672,21 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: clamp(80px, 12vh, 140px) clamp(20px, 5vw, 60px);
+    padding: clamp(90px, 12vh, 130px) clamp(20px, 5vw, 60px);
     position: relative;
 }
 .hero-inner {
     text-align: center;
-    max-width: 800px;
+    max-width: 780px;
     width: 100%;
+    position: relative;
+    z-index: 2;
 }
 .hero-avatar-wrap {
     position: relative;
-    width: clamp(130px, 18vw, 180px);
-    height: clamp(130px, 18vw, 180px);
-    margin: 0 auto 32px;
+    width: clamp(140px, 18vw, 188px);
+    height: clamp(140px, 18vw, 188px);
+    margin: 0 auto 30px;
 }
 .hero-avatar-ring {
     position: absolute; inset: 0;
@@ -601,101 +704,102 @@ body {
     border-radius: 50%;
     background: var(--obsidian);
     padding: 4px;
+    position: relative;
+    z-index: 1;
 }
 .hero-avatar-img {
     width: 100%; height: 100%;
     border-radius: 50%;
     object-fit: cover;
+    object-position: center 18%;
     cursor: pointer;
     transition: transform 0.4s ease;
+    display: block;
 }
 .hero-avatar-img:hover { transform: scale(1.05); }
 .hero-crown {
     position: absolute;
-    top: -22px;
+    top: -24px;
     left: 50%; transform: translateX(-50%);
     font-size: 2rem;
     filter: drop-shadow(0 0 12px var(--gold-pure));
     animation: crownFloat 3s ease-in-out infinite;
+    z-index: 2;
 }
 @keyframes crownFloat {
     0%, 100% { transform: translateX(-50%) translateY(0); }
     50%       { transform: translateX(-50%) translateY(-6px); }
 }
-
 .hero-eyebrow {
     font-family: var(--font-en);
-    font-size: clamp(0.6rem, 1.4vw, 0.75rem);
+    font-size: clamp(0.62rem, 1.4vw, 0.78rem);
     letter-spacing: 5px;
-    color: rgba(212,175,55,0.6);
-    margin-bottom: 18px;
+    color: rgba(212,175,55,0.72);
+    margin-bottom: 16px;
     text-transform: uppercase;
+    direction: ltr;
 }
 .hero-headline {
     font-family: var(--font-ar);
-    font-size: clamp(1.8rem, 5vw, 3.4rem);
-    font-weight: 700;
+    font-size: clamp(1.85rem, 5vw, 3.4rem);
+    font-weight: 800;
     color: var(--text-primary);
     line-height: 1.4;
     margin-bottom: 16px;
     min-height: 1.4em;
+    text-shadow: 0 4px 30px rgba(0,0,0,0.7);
 }
 .hero-sub {
     font-family: var(--font-ar);
     font-size: clamp(1rem, 2.2vw, 1.25rem);
     font-weight: 400;
-    color: rgba(255,255,255,0.65);
+    color: rgba(255,255,255,0.76);
     line-height: 2;
-    margin-bottom: 40px;
+    margin-bottom: 42px;
     max-width: 580px;
     margin-left: auto;
     margin-right: auto;
 }
-.hero-sub span { color: var(--gold-pure); font-weight: 600; }
+.hero-sub span { color: var(--gold-pure); font-weight: 700; }
 
 .hero-scroll-hint {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 8px;
-    color: rgba(255,255,255,0.35);
+    color: rgba(255,255,255,0.52);
     font-family: var(--font-ar);
     font-size: 0.85rem;
-    font-weight: 400;
-    animation: hintBob 2s ease-in-out infinite;
+    font-weight: 500;
+    animation: hintBob 2.2s ease-in-out infinite;
 }
 .scroll-arrow {
-    width: 1px; height: 44px;
-    background: linear-gradient(180deg, transparent, rgba(212,175,55,0.5));
+    width: 1px; height: 42px;
+    background: linear-gradient(180deg, transparent, rgba(212,175,55,0.65));
     margin: 0 auto;
 }
 @keyframes hintBob {
-    0%, 100% { transform: translateY(0); opacity: 0.35; }
-    50%       { transform: translateY(6px); opacity: 0.6; }
+    0%, 100% { transform: translateY(0); opacity: 0.45; }
+    50%       { transform: translateY(6px); opacity: 0.8; }
 }
 
 /* ═══════════════════════════════════════════════════════════
-   SCENE 04: CINEMATIC PHOTO JOURNEY
+   SCENE 04: EDITORIAL PORTRAIT PHOTO JOURNEY
 ═══════════════════════════════════════════════════════════ */
 #scenePhotoJourney {
     position: relative;
 }
-/* ═══════════════════════════════════════════════════════════
-   SCENE 04: CINEMATIC PHOTO JOURNEY — EDITORIAL REDESIGN
-═══════════════════════════════════════════════════════════ */
-
-/* — Scene Progress Dots — */
 .photo-progress-nav {
     position: fixed;
-    left: 28px;
+    left: 24px;
     top: 50%;
     transform: translateY(-50%);
     z-index: 8000;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 12px;
     opacity: 0;
-    transition: opacity 0.5s ease;
+    transition: opacity 0.45s ease;
     pointer-events: none;
 }
 .photo-progress-nav.visible {
@@ -703,457 +807,495 @@ body {
     pointer-events: all;
 }
 .prog-dot {
-    width: 6px;
-    height: 6px;
+    width: 8px;
+    height: 8px;
+    padding: 0;
     border-radius: 50%;
-    background: rgba(212,175,55,0.3);
-    border: 1px solid rgba(212,175,55,0.4);
+    background: rgba(212,175,55,0.32);
+    border: 1px solid rgba(212,175,55,0.5);
     cursor: pointer;
-    transition: all 0.4s ease;
+    transition: all 0.35s ease;
 }
 .prog-dot.active {
     background: var(--gold-pure);
-    width: 6px;
     height: 28px;
     border-radius: 4px;
-    box-shadow: 0 0 12px rgba(212,175,55,0.6);
+    box-shadow: 0 0 12px rgba(212,175,55,0.65);
 }
 @media (max-width: 768px) { .photo-progress-nav { display: none; } }
 
-/* — Base Scene Section — */
 .photo-scene-section {
-    height: 100svh;
+    min-height: 100svh;
     position: relative;
     overflow: hidden;
     display: flex;
-    align-items: stretch;
-}
-
-/* — Photo Background (Ken Burns base) — */
-.photo-bg {
-    position: absolute; inset: 0;
-    background-size: cover;
-    background-position: center top;
-    will-change: transform;
-    transform-origin: center;
-}
-
-/* ─── Layout A: SPLIT — photo right, text panel left ─── */
-.photo-scene-section.layout-split .photo-bg {
-    left: 45%;
-    right: 0;
-    clip-path: polygon(8% 0%, 100% 0%, 100% 100%, 0% 100%);
-}
-.photo-scene-section.layout-split .photo-overlay {
-    left: 45%;
-    right: 0;
-    position: absolute;
-    background: linear-gradient(100deg, rgba(5,1,8,0.95) 0%, rgba(5,1,8,0.4) 40%, rgba(5,1,8,0.15) 100%);
-}
-.photo-scene-section.layout-split .photo-panel {
-    position: relative;
-    z-index: 2;
-    width: 52%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0 clamp(30px, 6vw, 90px);
-    background: linear-gradient(135deg, rgba(12,2,24,0.98) 0%, rgba(8,1,16,0.92) 100%);
-}
-
-/* ─── Layout B: FULL BLEED with bottom text ─── */
-.photo-scene-section.layout-full .photo-bg {
-    inset: 0;
-}
-.photo-scene-section.layout-full .photo-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(
-        180deg,
-        rgba(5,1,8,0.1) 0%,
-        rgba(5,1,8,0.05) 30%,
-        rgba(5,1,8,0.8) 70%,
-        rgba(5,1,8,0.97) 100%
-    );
-}
-.photo-scene-section.layout-full .photo-panel {
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    z-index: 2;
-    padding: clamp(30px, 5vh, 55px) clamp(30px, 8vw, 100px);
-}
-
-/* ─── Layout C: REVERSE SPLIT — photo left, text right ─── */
-.photo-scene-section.layout-reverse .photo-bg {
-    right: 45%;
-    left: 0;
-    clip-path: polygon(0% 0%, 100% 0%, 92% 100%, 0% 100%);
-}
-.photo-scene-section.layout-reverse .photo-overlay {
-    right: 45%;
-    left: 0;
-    position: absolute;
-    background: linear-gradient(260deg, rgba(5,1,8,0.95) 0%, rgba(5,1,8,0.4) 40%, rgba(5,1,8,0.15) 100%);
-}
-.photo-scene-section.layout-reverse .photo-panel {
-    position: absolute;
-    right: 0;
-    width: 52%;
-    top: 0; bottom: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0 clamp(30px, 6vw, 90px);
-    z-index: 2;
-    background: linear-gradient(225deg, rgba(12,2,24,0.98) 0%, rgba(8,1,16,0.92) 100%);
-}
-
-/* ─── Layout D: CINEMATIC CENTER — full bleed, centered minimal text ─── */
-.photo-scene-section.layout-cinematic .photo-bg { inset: 0; }
-.photo-scene-section.layout-cinematic .photo-overlay {
-    position: absolute; inset: 0;
-    background: radial-gradient(ellipse at center, rgba(5,1,8,0.1) 0%, rgba(5,1,8,0.85) 100%);
-}
-.photo-scene-section.layout-cinematic .photo-panel {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    text-align: center;
-    padding: 0 clamp(20px, 10vw, 180px);
+    padding: clamp(72px, 9vh, 100px) clamp(24px, 6vw, 90px);
+    border-top: 1px solid rgba(212,175,55,0.08);
 }
 
-/* — Cinematic Letterbox Bars — */
-.scene-bar {
+/* Atmospheric blurred echo + warm cinema aura behind each scene */
+.scene-ambient-bg {
     position: absolute;
-    left: 0; right: 0;
-    height: clamp(35px, 5vh, 60px);
-    background: rgba(0,0,0,0.85);
-    z-index: 3;
-    backdrop-filter: blur(4px);
+    inset: -32px;
+    background-size: cover;
+    background-position: center 20%;
+    filter: blur(42px) brightness(0.45) saturate(1.2);
+    opacity: 0.58;
+    transform: scale(1.1);
+    z-index: 0;
+    pointer-events: none;
 }
-.scene-bar.top-bar { top: 0; }
-.scene-bar.bottom-bar { bottom: 0; }
-
-/* — Scene Number (Large editorial) — */
+.scene-ambient-vignette {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 65% 60% at 50% 42%, rgba(196, 82, 110, 0.14) 0%, transparent 65%),
+        radial-gradient(ellipse at center, rgba(16, 4, 30, 0.25) 0%, rgba(8, 2, 14, 0.72) 72%, rgba(5, 1, 8, 0.94) 100%);
+    z-index: 0;
+    pointer-events: none;
+}
+.scene-bar.top-bar {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(212,175,55,0.22), transparent);
+    z-index: 2;
+    pointer-events: none;
+}
 .scene-number-bg {
     position: absolute;
     font-family: var(--font-en);
-    font-size: clamp(8rem, 18vw, 16rem);
+    font-size: clamp(7rem, 16vw, 14rem);
     font-weight: 900;
-    color: rgba(212,175,55,0.04);
+    color: rgba(212,175,55,0.065);
     line-height: 1;
     z-index: 1;
     pointer-events: none;
     user-select: none;
-    right: 4%;
-    bottom: 5%;
-    letter-spacing: -10px;
+    left: 4%;
+    bottom: 4%;
+    letter-spacing: -6px;
 }
 
-/* — Text elements inside .photo-panel — */
+/* Clean CSS Grid Container — zero RTL overlap */
+.photo-scene-grid {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1180px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(28px, 5vw, 72px);
+}
+
+/* Layout A: SPLIT (RTL default: text on right, portrait on left) */
+.photo-scene-section.layout-split .photo-panel { order: 1; }
+.photo-scene-section.layout-split .photo-stage { order: 2; }
+
+/* Layout C: REVERSE (portrait on right, text on left) */
+.photo-scene-section.layout-reverse .photo-stage { order: 1; }
+.photo-scene-section.layout-reverse .photo-panel { order: 2; }
+
+/* Layout B & D: FULL / CINEMATIC — centered editorial showcase */
+.photo-scene-section.layout-full .photo-scene-grid,
+.photo-scene-section.layout-cinematic .photo-scene-grid {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+    gap: clamp(18px, 3vh, 28px);
+    max-width: 780px;
+}
+.photo-scene-section.layout-full .photo-stage,
+.photo-scene-section.layout-cinematic .photo-stage {
+    order: 1;
+}
+.photo-scene-section.layout-full .photo-panel,
+.photo-scene-section.layout-cinematic .photo-panel {
+    order: 2;
+    align-items: center;
+}
+
+/* Borderless Seamless Editorial Portrait (NO card border, NO badge clutter) */
+.photo-stage {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.photo-stage::before {
+    content: '';
+    position: absolute;
+    width: 82%;
+    height: 82%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212,175,55,0.2) 0%, rgba(196,82,110,0.16) 45%, transparent 72%);
+    filter: blur(40px);
+    z-index: 0;
+    pointer-events: none;
+}
+.photo-frame {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: clamp(290px, 38vw, 460px);
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    /* Soft organic edge fade — melts photo seamlessly into background without card edges */
+    -webkit-mask-image: radial-gradient(ellipse 88% 92% at 50% 48%, #000 58%, rgba(0,0,0,0.78) 76%, transparent 100%);
+    mask-image: radial-gradient(ellipse 88% 92% at 50% 48%, #000 58%, rgba(0,0,0,0.78) 76%, transparent 100%);
+    transition: transform 0.6s cubic-bezier(0.16,1,0.3,1), filter 0.45s ease;
+}
+.photo-scene-section.layout-full .photo-frame,
+.photo-scene-section.layout-cinematic .photo-frame {
+    max-width: clamp(260px, 34vw, 390px);
+    aspect-ratio: 3 / 4;
+}
+.photo-frame:hover {
+    transform: translateY(-6px) scale(1.02);
+    filter: brightness(1.05);
+}
+.photo-frame-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: var(--img-pos, center 18%);
+    transform: scale(var(--img-scale, 1));
+    transform-origin: var(--img-origin, center 25%);
+    display: block;
+    transition: transform 0.9s cubic-bezier(0.16,1,0.3,1);
+    will-change: transform;
+}
+.photo-frame:hover .photo-frame-img {
+    transform: scale(calc(var(--img-scale, 1) * 1.05));
+}
+
+/* Text Panel */
+.photo-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+}
 .ps-eyebrow {
     font-family: var(--font-en);
-    font-size: clamp(0.55rem, 1.2vw, 0.68rem);
-    letter-spacing: 6px;
-    color: rgba(212,175,55,0.55);
+    font-size: clamp(0.6rem, 1.2vw, 0.72rem);
+    letter-spacing: 5px;
+    color: rgba(212,175,55,0.72);
     text-transform: uppercase;
-    margin-bottom: 20px;
-    display: flex;
+    margin-bottom: 14px;
+    display: inline-flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
+    direction: ltr;
 }
 .ps-eyebrow::before {
     content: '';
     display: block;
-    width: 30px;
+    width: 26px;
     height: 1px;
-    background: rgba(212,175,55,0.4);
+    background: rgba(212,175,55,0.45);
     flex-shrink: 0;
 }
-.layout-cinematic .ps-eyebrow { justify-content: center; }
-.layout-cinematic .ps-eyebrow::before { display: none; }
-
+.layout-full .ps-eyebrow::before,
+.layout-cinematic .ps-eyebrow::before {
+    display: none;
+}
 .ps-title {
     font-family: var(--font-ar);
-    font-size: clamp(2.4rem, 6vw, 5.5rem);
+    font-size: clamp(2.2rem, 5.2vw, 4.4rem);
     font-weight: 800;
     color: var(--text-primary);
-    line-height: 1.15;
-    margin-bottom: 18px;
-    text-shadow: 0 2px 30px rgba(0,0,0,0.6);
-    overflow: hidden;
+    line-height: 1.18;
+    margin-bottom: 14px;
+    text-shadow: 0 4px 28px rgba(0,0,0,0.75);
 }
-.ps-title-inner {
-    display: block;
-    will-change: transform;
-}
-
 .ps-line {
     display: block;
-    width: 40px;
+    width: 48px;
     height: 2px;
-    background: var(--gold-pure);
+    background: linear-gradient(90deg, var(--gold-pure), var(--rose-muted));
     margin-bottom: 18px;
     box-shadow: 0 0 12px rgba(212,175,55,0.4);
 }
-.layout-cinematic .ps-line { margin: 18px auto; }
-
 .ps-caption {
     font-family: var(--font-ar);
-    font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+    font-size: clamp(1rem, 1.85vw, 1.2rem);
     font-weight: 400;
-    color: rgba(255,255,255,0.65);
+    color: rgba(255,255,255,0.8);
     line-height: 2;
-    max-width: 420px;
+    max-width: 460px;
 }
-.layout-cinematic .ps-caption { text-align: center; margin: 0 auto; }
-.ps-caption .accent { color: var(--gold-pure); font-weight: 600; }
+.ps-caption .accent { color: var(--gold-pure); font-weight: 700; }
 
 .ps-open-btn {
-    margin-top: 28px;
+    margin-top: 26px;
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    padding: 10px 0;
+    padding: 9px 20px 9px 14px;
     font-family: var(--font-ar);
-    font-size: 0.8rem;
-    color: rgba(212,175,55,0.55);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--gold-pure);
     cursor: pointer;
     transition: all 0.3s ease;
-    background: none;
-    border: none;
-    position: relative;
+    background: rgba(212,175,55,0.08);
+    border: 1px solid rgba(212,175,55,0.34);
+    border-radius: 999px;
 }
-.ps-open-btn::after {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 0;
-    width: 0; height: 1px;
-    background: var(--gold-pure);
-    transition: width 0.4s ease;
-}
-.ps-open-btn:hover { color: var(--gold-pure); }
-.ps-open-btn:hover::after { width: 100%; }
-.ps-open-icon {
-    width: 34px; height: 34px;
-    border-radius: 50%;
-    border: 1px solid rgba(212,175,55,0.3);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 0.9rem;
-    transition: all 0.3s ease;
-}
-.ps-open-btn:hover .ps-open-icon {
-    background: rgba(212,175,55,0.12);
+.ps-open-btn:hover {
+    background: rgba(212,175,55,0.18);
     border-color: var(--gold-pure);
+    transform: translateY(-2px);
+}
+.ps-open-icon {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    border: 1px solid rgba(212,175,55,0.4);
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 0.85rem;
 }
 
-/* Mobile layout — all become full bleed */
-@media (max-width: 768px) {
-    .photo-scene-section.layout-split .photo-bg,
-    .photo-scene-section.layout-reverse .photo-bg {
-        inset: 0;
-        clip-path: none;
-        left: 0; right: 0;
+@media (max-width: 900px) {
+    .photo-scene-section {
+        min-height: auto;
+        padding: 76px 20px 64px;
     }
-    .photo-scene-section.layout-split .photo-overlay,
-    .photo-scene-section.layout-reverse .photo-overlay {
-        inset: 0;
-        left: 0; right: 0;
-        background: linear-gradient(180deg, rgba(5,1,8,0.1) 0%, rgba(5,1,8,0.92) 60%, rgba(5,1,8,0.98) 100%);
+    .photo-scene-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+        text-align: center;
+        justify-items: center;
+    }
+    .photo-scene-section.layout-split .photo-stage,
+    .photo-scene-section.layout-reverse .photo-stage {
+        order: 1;
     }
     .photo-scene-section.layout-split .photo-panel,
     .photo-scene-section.layout-reverse .photo-panel {
-        position: absolute;
-        bottom: 0; left: 0; right: 0;
-        width: 100%;
-        top: auto;
-        background: none;
-        padding: clamp(24px, 4vh, 40px) clamp(20px, 6vw, 40px);
+        order: 2;
+        align-items: center;
     }
-    .ps-title { font-size: clamp(2rem, 8vw, 3rem); }
+    .photo-frame,
+    .photo-scene-section.layout-full .photo-frame,
+    .photo-scene-section.layout-cinematic .photo-frame {
+        max-width: min(82vw, 340px);
+    }
+    .ps-eyebrow::before { display: none; }
+    .ps-title { font-size: clamp(2rem, 8vw, 2.9rem); }
 }
 
 /* ═══════════════════════════════════════════════════════════
-   FILM STRIP PHOTO REEL — Redesigned
+   SCENE 05: EDITORIAL GALLERY ALBUM (Borderless Lookbook)
 ═══════════════════════════════════════════════════════════ */
 .photo-reel-section {
     position: relative;
-    padding: clamp(80px, 10vh, 120px) 0 clamp(70px, 9vh, 110px);
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: clamp(68px, 8vh, 96px) 0 clamp(56px, 7vh, 80px);
     overflow: hidden;
     direction: ltr;
-    background: linear-gradient(180deg, rgba(5,1,8,0) 0%, rgba(12,2,24,0.4) 40%, rgba(5,1,8,0) 100%);
+    background:
+        radial-gradient(ellipse 75% 60% at 50% 50%, rgba(123, 26, 56, 0.18) 0%, transparent 72%),
+        linear-gradient(180deg, rgba(5,1,8,0) 0%, rgba(22,6,40,0.55) 50%, rgba(5,1,8,0) 100%);
+    border-top: 1px solid rgba(212,175,55,0.1);
 }
 .photo-reel-header {
     text-align: center;
-    margin-bottom: clamp(32px, 5vh, 55px);
+    margin-bottom: clamp(20px, 3.5vh, 36px);
     padding: 0 20px;
     direction: rtl;
-    position: relative;
 }
 .photo-reel-header h2 {
     font-family: var(--font-ar);
-    font-size: clamp(1.5rem, 3.5vw, 2.4rem);
-    font-weight: 700;
+    font-size: clamp(1.6rem, 3.8vw, 2.6rem);
+    font-weight: 800;
     color: var(--text-primary);
     margin-bottom: 6px;
 }
 .photo-reel-header p {
-    font-size: clamp(0.82rem, 1.6vw, 0.95rem);
-    font-weight: 400;
+    font-size: clamp(0.88rem, 1.7vw, 1rem);
     color: var(--text-muted);
-    letter-spacing: 2px;
+    margin-bottom: 12px;
 }
 .reel-scroll-hint {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    bottom: -32px;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: rgba(212,175,55,0.35);
+    color: rgba(212,175,55,0.7);
     font-size: 0.7rem;
     letter-spacing: 3px;
     font-family: var(--font-en);
-    white-space: nowrap;
+    direction: ltr;
 }
 .reel-scroll-hint::before,
 .reel-scroll-hint::after {
     content: '';
     display: block;
-    width: 28px; height: 1px;
-    background: rgba(212,175,55,0.25);
+    width: 24px; height: 1px;
+    background: rgba(212,175,55,0.35);
 }
 
-/* Film perforation holes */
-.film-strip-holes {
-    display: flex;
-    gap: clamp(18px, 2.5vw, 28px);
-    padding: 10px clamp(30px, 6vw, 80px);
-    margin-bottom: 14px;
-    direction: ltr;
-}
-.film-hole {
-    width: clamp(12px, 1.5vw, 18px);
-    height: clamp(12px, 1.5vw, 18px);
-    border-radius: 4px;
-    background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.08);
-    flex-shrink: 0;
+/* Subtle horizontal golden hairline replacing heavy dark card frames */
+.film-strip-perfs {
+    width: 100%;
+    height: 1px;
+    margin: 12px 0;
+    background: linear-gradient(90deg, transparent 0%, rgba(212,175,55,0.32) 20%, rgba(196,82,110,0.32) 50%, rgba(212,175,55,0.32) 80%, transparent 100%);
 }
 
+.reel-viewport {
+    width: 100%;
+    overflow: hidden;
+}
 .reel-track {
     display: flex;
-    gap: clamp(16px, 2.2vw, 28px);
-    padding: 0 clamp(30px, 6vw, 80px);
+    gap: clamp(22px, 3vw, 40px);
+    padding: 18px clamp(28px, 6vw, 84px);
     width: max-content;
     will-change: transform;
     direction: ltr;
-    align-items: flex-end;
+    align-items: flex-start;
 }
 
-/* Alternating card heights for dynamic feel */
+/* Borderless Editorial Gallery Plates (NO rounded card box) */
 .reel-card {
     flex-shrink: 0;
     position: relative;
-    overflow: hidden;
     cursor: pointer;
-    border-radius: 20px;
-    background: var(--velvet-dark);
-    border: 1px solid rgba(255,255,255,0.06);
-    transition: transform 0.45s cubic-bezier(0.16,1,0.3,1), box-shadow 0.4s ease;
     direction: rtl;
+    width: clamp(225px, 21vw, 295px);
+    background: transparent;
+    border: none;
+    transition: transform 0.5s cubic-bezier(0.16,1,0.3,1);
 }
-/* Normal cards */
-.reel-card {
-    width: clamp(220px, 20vw, 300px);
-    height: clamp(320px, 44vh, 440px);
+.reel-card:nth-child(even) {
+    margin-top: clamp(14px, 3vh, 32px);
 }
-/* Tall cards — every 3rd */
 .reel-card:nth-child(3n+1) {
-    height: clamp(380px, 54vh, 520px);
-    align-self: flex-start;
-}
-/* Wide short cards — every 5th */
-.reel-card:nth-child(5n) {
-    width: clamp(280px, 26vw, 380px);
-    height: clamp(280px, 38vh, 360px);
+    width: clamp(245px, 23.5vw, 330px);
 }
 .reel-card:hover {
-    transform: translateY(-10px) scale(1.02);
-    box-shadow: 0 30px 70px rgba(0,0,0,0.9), 0 0 30px rgba(212,175,55,0.1);
-    border-color: rgba(212,175,55,0.3);
+    transform: translateY(-8px);
     z-index: 2;
 }
+.reel-media-wrap {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    position: relative;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 7%, #000 88%, transparent 100%),
+                        linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(180deg, transparent 0%, #000 7%, #000 88%, transparent 100%),
+                linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
+    mask-composite: intersect;
+}
 .reel-card-img {
-    width: 100%; height: 100%;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
-    transition: transform 0.8s cubic-bezier(0.16,1,0.3,1);
+    object-position: var(--img-pos, center 18%);
+    transform: scale(var(--img-scale, 1));
+    transform-origin: var(--img-origin, center 25%);
+    transition: transform 0.85s cubic-bezier(0.16,1,0.3,1), filter 0.4s ease;
     display: block;
 }
-.reel-card:hover .reel-card-img { transform: scale(1.07); }
-.reel-card-overlay {
-    position: absolute; inset: 0;
-    background: linear-gradient(180deg,
-        rgba(5,1,8,0) 50%,
-        rgba(5,1,8,0.6) 75%,
-        rgba(5,1,8,0.98) 100%
-    );
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: clamp(14px, 2.5vw, 22px);
-    opacity: 0;
-    transition: opacity 0.4s ease;
+.reel-card:hover .reel-card-img {
+    transform: scale(calc(var(--img-scale, 1) * 1.06));
+    filter: brightness(1.06);
 }
-.reel-card:hover .reel-card-overlay { opacity: 1; }
-/* Always visible overlay for non-hover */
-.reel-card-overlay-fixed {
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    background: linear-gradient(180deg, transparent 0%, rgba(5,1,8,0.95) 100%);
-    padding: clamp(14px, 2.5vw, 22px);
+
+/* Clean Floating Editorial Caption below the photo (never covers face/body) */
+.reel-card-caption {
+    padding: 10px 4px 0;
+    text-align: right;
+}
+.reel-meta-row {
     display: flex;
-    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+.reel-num {
+    font-family: var(--font-en);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: rgba(212,175,55,0.65);
+    direction: ltr;
 }
 .reel-tag {
-    display: inline-block;
-    background: rgba(212,175,55,0.15);
-    border: 1px solid rgba(212,175,55,0.4);
     color: var(--gold-pure);
-    font-size: 0.72rem;
+    font-size: 0.76rem;
     font-weight: 700;
-    padding: 3px 12px;
-    border-radius: 30px;
-    margin-bottom: 7px;
-    letter-spacing: 0.5px;
-    width: fit-content;
 }
 .reel-title {
-    font-size: clamp(0.95rem, 2vw, 1.15rem);
+    font-size: clamp(1rem, 1.8vw, 1.16rem);
     font-weight: 700;
     color: #ffffff;
-    margin-bottom: 3px;
-    text-shadow: 0 2px 8px rgba(0,0,0,0.8);
-    line-height: 1.3;
+    margin-bottom: 2px;
+    line-height: 1.35;
 }
 .reel-line {
-    font-size: clamp(0.75rem, 1.4vw, 0.85rem);
-    font-weight: 400;
-    color: rgba(255,255,255,0.55);
-    line-height: 1.5;
+    font-size: clamp(0.78rem, 1.4vw, 0.86rem);
+    color: rgba(255,255,255,0.62);
+    line-height: 1.45;
 }
 
-/* Bottom film strip holes */
-.film-strip-holes.bottom { margin-top: 14px; }
+.reel-progress-wrap {
+    width: min(320px, 60vw);
+    height: 3px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 3px;
+    margin: 20px auto 0;
+    overflow: hidden;
+}
+.reel-progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--rose-muted), var(--gold-pure));
+}
 
-
+@media (max-width: 768px) {
+    .photo-reel-section {
+        min-height: auto;
+        padding: 64px 0 56px;
+    }
+    .reel-viewport {
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+    .reel-viewport::-webkit-scrollbar { display: none; }
+    .reel-track {
+        padding: 10px 24px;
+        gap: 20px;
+    }
+    .reel-card,
+    .reel-card:nth-child(3n+1) {
+        width: 74vw;
+        max-width: 310px;
+        scroll-snap-align: center;
+    }
+    .reel-card:nth-child(even) { margin-top: 0; }
+    .reel-progress-wrap { display: none; }
+}
 
 /* ═══════════════════════════════════════════════════════════
-   SCENE 05: CHRONOMETER
+   SCENE 06: CHRONOMETER
 ═══════════════════════════════════════════════════════════ */
 #sceneChrono {
     min-height: 100svh;
@@ -1161,52 +1303,55 @@ body {
     align-items: center;
     justify-content: center;
     padding: clamp(80px, 10vh, 120px) clamp(20px, 5vw, 60px);
+    position: relative;
 }
 .chrono-inner {
     max-width: 960px;
     width: 100%;
     text-align: center;
+    position: relative;
+    z-index: 2;
 }
 .chrono-eyebrow {
     font-family: var(--font-en);
-    font-size: clamp(0.6rem, 1.4vw, 0.75rem);
+    font-size: clamp(0.62rem, 1.4vw, 0.76rem);
     letter-spacing: 5px;
-    color: rgba(212,175,55,0.55);
-    margin-bottom: 16px;
+    color: rgba(212,175,55,0.68);
+    margin-bottom: 14px;
     text-transform: uppercase;
+    direction: ltr;
 }
 .chrono-headline {
     font-size: clamp(1.8rem, 5vw, 3.2rem);
-    font-weight: 700;
+    font-weight: 800;
     color: var(--text-primary);
     margin-bottom: 10px;
     line-height: 1.4;
 }
 .chrono-sub {
     font-size: clamp(1rem, 2vw, 1.2rem);
-    font-weight: 400;
     color: var(--text-muted);
-    margin-bottom: 52px;
+    margin-bottom: 44px;
     line-height: 2;
 }
-.chrono-sub span { color: var(--gold-pure); font-weight: 600; }
+.chrono-sub span { color: var(--gold-pure); font-weight: 700; }
 
 .chrono-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: clamp(14px, 2.5vw, 24px);
-    margin-bottom: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(14px, 2.5vw, 22px);
+    margin-bottom: clamp(14px, 2.5vw, 22px);
 }
 .chrono-grid-bottom {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: clamp(14px, 2.5vw, 24px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(14px, 2.5vw, 22px);
 }
 .chrono-tile {
     background: linear-gradient(160deg, rgba(30,4,56,0.9) 0%, rgba(12,2,24,0.95) 100%);
-    border: 1px solid rgba(212,175,55,0.2);
+    border: 1px solid rgba(212,175,55,0.22);
     border-radius: 24px;
-    padding: clamp(22px, 4vw, 36px) clamp(16px, 3vw, 28px);
+    padding: clamp(22px, 3.8vw, 34px) clamp(14px, 3vw, 26px);
     cursor: pointer;
     transition: all 0.4s cubic-bezier(0.16,1,0.3,1);
     position: relative;
@@ -1216,58 +1361,75 @@ body {
     content: '';
     position: absolute; top: 0; left: 0; right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(212,175,55,0.3), transparent);
+    background: linear-gradient(90deg, transparent, rgba(212,175,55,0.35), transparent);
 }
 .chrono-tile:hover {
-    border-color: rgba(212,175,55,0.5);
-    transform: translateY(-6px);
-    box-shadow: 0 20px 50px rgba(0,0,0,0.7), 0 0 25px rgba(212,175,55,0.08);
+    border-color: rgba(212,175,55,0.55);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.72), 0 0 25px rgba(212,175,55,0.12);
 }
 .chrono-icon { font-size: 1.6rem; margin-bottom: 8px; }
 .chrono-number {
     font-family: var(--font-en);
-    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    font-size: clamp(1.9rem, 4.6vw, 3.3rem);
     font-weight: 900;
     color: var(--gold-pure);
     text-shadow: 0 0 20px rgba(212,175,55,0.4);
-    line-height: 1;
+    line-height: 1.1;
     margin-bottom: 8px;
     direction: ltr;
     display: block;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
 }
 .chrono-number.rose { color: var(--rose-whisper); text-shadow: 0 0 20px rgba(247,168,184,0.4); }
 .chrono-label {
-    font-size: clamp(0.85rem, 1.8vw, 1rem);
-    font-weight: 600;
-    color: rgba(255,255,255,0.8);
-    margin-bottom: 3px;
+    font-size: clamp(0.88rem, 1.8vw, 1.02rem);
+    font-weight: 700;
+    color: rgba(255,255,255,0.88);
+    margin-bottom: 4px;
 }
 .chrono-micro {
-    font-size: clamp(0.72rem, 1.4vw, 0.82rem);
-    font-weight: 400;
+    font-size: clamp(0.75rem, 1.4vw, 0.84rem);
     color: var(--text-muted);
     line-height: 1.5;
 }
-
+.chrono-live-breakdown {
+    margin-top: 26px;
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: rgba(212,175,55,0.08);
+    border: 1px solid rgba(212,175,55,0.26);
+    color: var(--gold-glow);
+    font-size: clamp(0.85rem, 1.7vw, 0.98rem);
+    font-weight: 600;
+}
 .chrono-note {
-    margin-top: 36px;
-    font-size: clamp(1rem, 2.2vw, 1.2rem);
-    font-weight: 400;
-    color: rgba(255,255,255,0.5);
-    font-style: italic;
+    margin-top: 24px;
+    font-size: clamp(1rem, 2.2vw, 1.18rem);
+    color: rgba(255,255,255,0.62);
     line-height: 2;
 }
-.chrono-note span { color: var(--gold-pure); font-style: normal; font-weight: 600; }
+.chrono-note span { color: var(--gold-pure); font-weight: 700; }
+
+@media (max-width: 560px) {
+    .chrono-grid-bottom {
+        grid-template-columns: 1fr;
+    }
+    .chrono-tile { padding: 18px 12px; border-radius: 18px; }
+    .chrono-number { font-size: clamp(1.5rem, 6.2vw, 2.2rem); }
+}
 
 /* ═══════════════════════════════════════════════════════════
-   SCENE 06: ROYAL CINEMATIC LETTER
+   SCENE 07: ROYAL CINEMATIC LETTER
 ═══════════════════════════════════════════════════════════ */
 #sceneLetter {
     min-height: 100svh;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: clamp(80px, 10vh, 120px) clamp(20px, 5vw, 60px);
+    padding: clamp(90px, 10vh, 130px) clamp(20px, 5vw, 60px);
     position: relative;
 }
 .letter-paper {
@@ -1275,14 +1437,14 @@ body {
     width: 100%;
     background: linear-gradient(165deg, rgba(26, 4, 48, 0.96) 0%, rgba(10, 2, 20, 0.98) 100%);
     border-radius: 20px;
-    padding: clamp(48px, 8vw, 75px) clamp(28px, 6vw, 65px);
+    padding: clamp(54px, 8vw, 76px) clamp(26px, 6vw, 64px) clamp(40px, 6vw, 56px);
     position: relative;
     box-shadow: 0 35px 100px rgba(0,0,0,0.95), 0 0 80px rgba(196,82,110,0.18), 0 0 40px rgba(212,175,55,0.14);
     text-align: right;
     border: 1.5px solid transparent;
     background-clip: padding-box;
+    z-index: 2;
 }
-/* Shimmering Gold Gradient Outer Border */
 .letter-paper::before {
     content: '';
     position: absolute;
@@ -1292,7 +1454,6 @@ body {
     z-index: -1;
     opacity: 0.75;
 }
-/* Inner Ornamental Frame */
 .letter-paper::after {
     content: '';
     position: absolute;
@@ -1301,7 +1462,6 @@ body {
     border: 1px dashed rgba(212,175,55,0.22);
     pointer-events: none;
 }
-/* Corner Ornaments */
 .letter-corner {
     position: absolute;
     width: 16px; height: 16px;
@@ -1310,18 +1470,17 @@ body {
     line-height: 1;
     z-index: 2;
     pointer-events: none;
-    opacity: 0.7;
+    opacity: 0.75;
 }
 .letter-corner.top-right { top: 16px; right: 16px; }
 .letter-corner.top-left  { top: 16px; left: 16px; }
 .letter-corner.bot-right { bottom: 16px; right: 16px; }
 .letter-corner.bot-left  { bottom: 16px; left: 16px; }
 
-/* 3D Wax Seal with Hanging Royal Ribbon */
 .wax-seal-wrapper {
     position: absolute;
     top: -34px;
-    right: clamp(30px, 8vw, 60px);
+    right: clamp(28px, 8vw, 60px);
     z-index: 10;
     display: flex;
     flex-direction: column;
@@ -1336,7 +1495,7 @@ body {
     align-items: center;
     justify-content: center;
     font-family: var(--font-en);
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     font-weight: 900;
     color: #ffffff;
     text-shadow: 0 1px 4px rgba(0,0,0,0.8), 0 0 12px var(--gold-glow);
@@ -1344,7 +1503,6 @@ body {
     cursor: pointer;
     transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     position: relative;
-    user-select: none;
 }
 .wax-seal::after {
     content: '';
@@ -1355,7 +1513,7 @@ body {
     pointer-events: none;
 }
 .wax-seal:hover {
-    transform: scale(1.16) rotate(8deg);
+    transform: scale(1.14) rotate(8deg);
     box-shadow: 0 14px 45px rgba(225,29,72,0.8), 0 0 30px var(--gold-pure);
 }
 .wax-ribbon {
@@ -1371,51 +1529,46 @@ body {
     clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
     border: 0.5px solid rgba(212,175,55,0.4);
 }
-.wax-ribbon-tail:nth-child(2) {
-    transform: rotate(14deg);
-    margin-left: -4px;
-}
-.wax-ribbon-tail:nth-child(1) {
-    transform: rotate(-14deg);
-}
+.wax-ribbon-tail:nth-child(1) { transform: rotate(-14deg); }
+.wax-ribbon-tail:nth-child(2) { transform: rotate(14deg); margin-left: -4px; }
 
 .letter-line {
     font-family: var(--font-ar);
-    font-size: clamp(1.08rem, 2.5vw, 1.35rem);
+    font-size: clamp(1.06rem, 2.4vw, 1.32rem);
     font-weight: 400;
     color: rgba(255,255,255,0);
-    line-height: 2.5;
-    transition: color 1.2s ease, transform 1.2s ease, text-shadow 1.2s ease;
+    line-height: 2.15;
+    transition: color 1s ease, transform 1s ease, text-shadow 1s ease;
     transform: translateY(14px);
     display: block;
-    margin-bottom: 6px;
+    margin-bottom: 16px;
 }
 .letter-line.revealed {
-    color: rgba(255,255,255,0.88);
+    color: rgba(255,255,255,0.9);
     transform: translateY(0);
     text-shadow: 0 2px 10px rgba(0,0,0,0.6);
 }
 .letter-line.accent-line {
     color: rgba(212,175,55,0);
     font-weight: 800;
-    font-size: clamp(1.22rem, 2.8vw, 1.55rem);
+    font-size: clamp(1.2rem, 2.8vw, 1.52rem);
+    margin-top: 8px;
+    margin-bottom: 18px;
 }
 .letter-line.accent-line.revealed {
     color: var(--gold-pure);
     text-shadow: 0 0 24px rgba(212,175,55,0.45);
 }
-
 .letter-signature {
-    margin-top: 40px;
-    padding-top: 24px;
-    border-top: 1px solid rgba(212,175,55,0.2);
-    font-size: clamp(0.92rem, 1.8vw, 1.05rem);
-    font-weight: 600;
+    margin-top: 32px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(212,175,55,0.22);
+    font-size: clamp(0.95rem, 1.8vw, 1.08rem);
+    font-weight: 700;
     color: var(--gold-pure);
     font-family: var(--font-ar);
-    text-align: left;
     opacity: 0;
-    transition: opacity 1.2s ease, transform 1.2s ease;
+    transition: opacity 1s ease, transform 1s ease;
     transform: translateY(10px);
     display: flex;
     align-items: center;
@@ -1426,16 +1579,20 @@ body {
     opacity: 1;
     transform: translateY(0);
 }
+@media (max-width: 768px) {
+    .letter-paper { padding: 54px 22px 34px; }
+    .wax-seal-wrapper { right: 24px; top: -30px; }
+}
 
 /* ═══════════════════════════════════════════════════════════
-   SCENE 07: CAKE & FINALE
+   SCENE 08: CAKE & FINALE
 ═══════════════════════════════════════════════════════════ */
 #sceneCake {
     min-height: 100svh;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
-    padding: clamp(80px, 10vh, 120px) clamp(20px, 5vw, 60px);
+    padding: clamp(325px, 44svh, 415px) clamp(20px, 5vw, 60px) clamp(48px, 6vh, 72px);
     position: relative;
 }
 .cake-inner {
@@ -1443,65 +1600,72 @@ body {
     width: 100%;
     text-align: center;
     position: relative;
-    z-index: 2;
+    z-index: 4;
+    background: radial-gradient(ellipse at center, rgba(5,1,8,0.78) 0%, rgba(5,1,8,0) 76%);
+    border-radius: 28px;
+    padding: 10px 16px 16px;
 }
 .cake-eyebrow {
     font-family: var(--font-ar);
-    font-size: clamp(0.9rem, 2vw, 1.05rem);
-    font-weight: 400;
-    color: var(--text-muted);
-    margin-bottom: 18px;
-    letter-spacing: 1px;
+    font-size: clamp(0.88rem, 1.9vw, 1rem);
+    color: var(--gold-warm);
+    margin-bottom: 8px;
+    font-weight: 600;
 }
 .cake-headline {
-    font-size: clamp(1.8rem, 5vw, 3rem);
-    font-weight: 700;
+    font-size: clamp(1.7rem, 4.6vw, 2.8rem);
+    font-weight: 800;
     color: var(--text-primary);
-    margin-bottom: 14px;
-    line-height: 1.4;
+    margin-bottom: 6px;
+    line-height: 1.3;
 }
 .cake-sub {
-    font-size: clamp(0.95rem, 2vw, 1.15rem);
-    font-weight: 400;
+    font-size: clamp(0.92rem, 1.9vw, 1.1rem);
     color: var(--text-muted);
-    margin-bottom: 44px;
-    line-height: 2;
+    margin-bottom: 20px;
+    line-height: 1.75;
 }
-
 .btn-candle {
     display: inline-flex;
     align-items: center;
     gap: 12px;
-    padding: 18px 50px;
-    border: 1.5px solid rgba(212,175,55,0.5);
+    padding: 14px 40px;
+    border: 1.5px solid rgba(212,175,55,0.6);
     border-radius: 60px;
-    background: transparent;
+    background: rgba(14, 2, 26, 0.72);
+    backdrop-filter: blur(10px);
     font-family: var(--font-ar);
-    font-size: clamp(1rem, 2.4vw, 1.2rem);
+    font-size: clamp(0.96rem, 2.2vw, 1.15rem);
     font-weight: 700;
     color: var(--gold-pure);
     cursor: pointer;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    margin-bottom: 32px;
+    margin-bottom: 18px;
 }
-.btn-candle:hover {
-    background: rgba(212,175,55,0.1);
+.btn-candle:hover:not(:disabled) {
+    background: rgba(212,175,55,0.16);
     border-color: var(--gold-pure);
-    transform: scale(1.06) translateY(-3px);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 25px rgba(212,175,55,0.2);
+    transform: scale(1.05) translateY(-3px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 25px rgba(212,175,55,0.25);
+}
+.btn-candle:disabled {
+    cursor: default;
+    opacity: 0.88;
 }
 
 .final-text {
     opacity: 0;
     transform: translateY(20px);
-    transition: opacity 1s ease, transform 1s ease;
+    pointer-events: none;
+    transition: opacity 0.9s ease, transform 0.9s ease;
 }
 .final-text.revealed {
     opacity: 1;
     transform: translateY(0);
+    pointer-events: auto;
 }
 .final-big {
-    font-size: clamp(1.8rem, 5vw, 3.2rem);
+    font-size: clamp(1.8rem, 5vw, 3.1rem);
     font-weight: 800;
     color: var(--text-primary);
     margin-bottom: 14px;
@@ -1510,32 +1674,52 @@ body {
 .final-big .rose { color: var(--rose-whisper); }
 .final-small {
     font-size: clamp(0.95rem, 2vw, 1.1rem);
-    font-weight: 400;
     color: var(--text-muted);
-    line-height: 2.2;
+    line-height: 2.1;
+    margin-bottom: 26px;
 }
-.final-small span { color: var(--gold-pure); font-weight: 600; }
+.final-small span { color: var(--gold-pure); font-weight: 700; }
+
+.btn-replay {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 26px;
+    border-radius: 999px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.24);
+    color: rgba(255,255,255,0.82);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+.btn-replay:hover {
+    border-color: var(--gold-pure);
+    color: var(--gold-pure);
+}
 
 /* ═══════════════════════════════════════════════════════════
-   FLOATING AUDIO DOCK — ULTRA-COMPACT MICRO PILL
+   FLOATING AUDIO DOCK
 ═══════════════════════════════════════════════════════════ */
 .audio-dock {
     position: fixed;
     bottom: 20px;
     left: 20px;
     z-index: 10000;
-    background: rgba(14, 2, 26, 0.88);
-    border: 1px solid rgba(212, 175, 55, 0.35);
+    background: rgba(14, 2, 26, 0.9);
+    border: 1px solid rgba(212, 175, 55, 0.38);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-radius: 30px;
-    padding: 4px 12px 4px 6px;
+    padding: 5px 14px 5px 7px;
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.75), 0 0 15px rgba(212, 175, 55, 0.1);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.75), 0 0 15px rgba(212, 175, 55, 0.12);
     transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     cursor: pointer;
+    color: inherit;
 }
 .audio-dock:hover {
     border-color: var(--gold-pure);
@@ -1544,21 +1728,15 @@ body {
 }
 .audio-btn {
     background: rgba(212, 175, 55, 0.18);
-    border: 1px solid rgba(212, 175, 55, 0.4);
-    width: 24px; height: 24px;
+    border: 1px solid rgba(212, 175, 55, 0.42);
+    width: 26px; height: 26px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    cursor: pointer;
-    font-size: 0.72rem;
+    font-size: 0.76rem;
     color: var(--gold-pure);
-    transition: all 0.2s ease;
     flex-shrink: 0;
-}
-.audio-dock:hover .audio-btn {
-    background: rgba(212, 175, 55, 0.3);
-    transform: scale(1.08);
 }
 .eq-bars { display: flex; align-items: flex-end; gap: 2px; height: 11px; }
 .eq-bar {
@@ -1576,67 +1754,111 @@ body {
 }
 .audio-label {
     font-family: var(--font-ar);
-    font-size: 0.72rem;
+    font-size: 0.76rem;
     font-weight: 600;
-    color: rgba(255, 255, 255, 0.75);
+    color: rgba(255, 255, 255, 0.85);
     white-space: nowrap;
-    letter-spacing: 0.2px;
 }
 @media (max-width: 768px) {
     .audio-dock {
         bottom: 14px;
         left: 14px;
-        padding: 3px 10px 3px 5px;
     }
 }
 
 /* ═══════════════════════════════════════════════════════════
-   CINEMATIC LIGHTBOX
+   CINEMATIC LIGHTBOX (Uncropped Portrait-Safe Display)
 ═══════════════════════════════════════════════════════════ */
 #lightbox {
     position: fixed; inset: 0;
-    background: rgba(0,0,0,0.95);
-    backdrop-filter: blur(20px);
-    z-index: 999999;
+    background: rgba(4, 1, 8, 0.94);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    z-index: 999995;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 24px;
+    padding: clamp(14px, 3vw, 28px);
     opacity: 0;
     visibility: hidden;
-    transition: all 0.4s ease;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
 }
 #lightbox.active { opacity: 1; visibility: visible; }
 .lightbox-wrap {
+    position: relative;
     background: linear-gradient(160deg, #1c062d 0%, #0b0118 100%);
-    border: 1px solid rgba(212,175,55,0.25);
+    border: 1px solid rgba(212,175,55,0.3);
     border-radius: 24px;
-    padding: clamp(20px, 4vw, 36px);
-    max-width: 680px;
+    padding: clamp(18px, 3.2vw, 32px);
+    max-width: 720px;
     width: 100%;
+    max-height: 92svh;
+    overflow-y: auto;
     text-align: center;
-    transform: scale(0.92);
-    transition: transform 0.4s cubic-bezier(0.175,0.885,0.32,1.275);
+    transform: scale(0.94);
+    transition: transform 0.35s cubic-bezier(0.175,0.885,0.32,1.275);
     box-shadow: 0 40px 100px rgba(0,0,0,1), 0 0 50px rgba(196,82,110,0.2);
 }
 #lightbox.active .lightbox-wrap { transform: scale(1); }
-.lightbox-img {
-    width: 100%;
-    max-height: 400px;
-    object-fit: cover;
+
+.lb-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+.lb-counter {
+    font-family: var(--font-en);
+    font-size: 0.78rem;
+    letter-spacing: 2px;
+    color: rgba(212,175,55,0.82);
+    direction: ltr;
+}
+.lb-close-x {
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.06);
+    color: #fff;
+    font-size: 1.15rem;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+.lb-close-x:hover {
+    border-color: var(--gold-pure);
+    color: var(--gold-pure);
+}
+.lightbox-media {
+    background: rgba(0,0,0,0.45);
     border-radius: 16px;
-    margin-bottom: 20px;
-    border: 1px solid rgba(212,175,55,0.2);
+    border: 1px solid rgba(212,175,55,0.22);
+    padding: 8px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.lightbox-img {
+    width: auto;
+    max-width: 100%;
+    max-height: 54svh;
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
 }
 .lightbox-nav {
     display: flex;
     justify-content: center;
     gap: 16px;
-    margin-bottom: 20px;
+    margin-bottom: 14px;
 }
 .lb-nav-btn {
-    background: rgba(212,175,55,0.1);
-    border: 1px solid rgba(212,175,55,0.3);
+    background: rgba(212,175,55,0.12);
+    border: 1px solid rgba(212,175,55,0.38);
     border-radius: 50%;
     width: 42px; height: 42px;
     display: flex;
@@ -1647,32 +1869,31 @@ body {
     font-size: 1.1rem;
     transition: all 0.2s ease;
 }
-.lb-nav-btn:hover { background: rgba(212,175,55,0.2); transform: scale(1.1); }
+.lb-nav-btn:hover { background: rgba(212,175,55,0.25); transform: scale(1.08); }
 .lightbox-title {
-    font-size: clamp(1.3rem, 3vw, 1.7rem);
-    font-weight: 700;
+    font-size: clamp(1.2rem, 2.8vw, 1.55rem);
+    font-weight: 800;
     color: var(--gold-pure);
-    margin-bottom: 8px;
+    margin-bottom: 6px;
 }
 .lightbox-desc {
-    font-size: clamp(0.9rem, 1.8vw, 1.05rem);
-    font-weight: 400;
-    color: rgba(255,255,255,0.7);
-    line-height: 1.9;
-    margin-bottom: 20px;
+    font-size: clamp(0.92rem, 1.8vw, 1.04rem);
+    color: rgba(255,255,255,0.8);
+    line-height: 1.85;
+    margin-bottom: 18px;
 }
 .lb-close {
     background: transparent;
-    border: 1px solid rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.2);
     border-radius: 30px;
-    padding: 10px 28px;
-    color: rgba(255,255,255,0.6);
+    padding: 9px 26px;
+    color: rgba(255,255,255,0.78);
     font-family: var(--font-ar);
     font-size: 0.9rem;
     cursor: pointer;
     transition: all 0.2s ease;
 }
-.lb-close:hover { border-color: rgba(255,255,255,0.4); color: #fff; }
+.lb-close:hover { border-color: var(--gold-pure); color: var(--gold-pure); }
 
 /* ═══════════════════════════════════════════════════════════
    PRAISE TOAST
@@ -1680,18 +1901,20 @@ body {
 .praise-toast {
     position: fixed;
     font-family: var(--font-ar);
-    font-size: 1.5rem;
+    font-size: clamp(1.1rem, 3vw, 1.45rem);
     font-weight: 700;
     color: var(--gold-pure);
     text-shadow: 0 0 20px var(--rose-muted), 0 3px 10px #000;
     pointer-events: none;
     z-index: 999997;
+    transform: translateX(-50%);
+    white-space: nowrap;
     animation: praiseFloat 1.4s forwards cubic-bezier(0.2,0.8,0.2,1);
 }
 @keyframes praiseFloat {
-    0%   { opacity: 1; transform: translateY(0) scale(0.8); }
-    40%  { opacity: 1; transform: translateY(-30px) scale(1.2); }
-    100% { opacity: 0; transform: translateY(-70px) scale(1); }
+    0%   { opacity: 1; transform: translate(-50%, 0) scale(0.82); }
+    40%  { opacity: 1; transform: translate(-50%, -28px) scale(1.14); }
+    100% { opacity: 0; transform: translate(-50%, -68px) scale(1); }
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -1705,29 +1928,14 @@ body {
     .film-grain { display: none; }
 }
 
-/* ═══════════════════════════════════════════════════════════
-   RESPONSIVE
-═══════════════════════════════════════════════════════════ */
-@media (max-width: 768px) {
-    .chrono-grid { grid-template-columns: 1fr 1fr; }
-    .chrono-grid-bottom { grid-template-columns: 1fr 1fr 1fr; }
-    .reel-card {
-        width: 82vw;
-        height: clamp(340px, 55vw, 460px);
-    }
-    .letter-paper { padding: 44px 24px 32px; }
-    .wax-seal { right: 28px; top: -26px; }
-    .cinematic-bar { height: 44px; }
-}
 @media (max-width: 480px) {
     .slot-box { width: 22vw; height: 26vw; border-radius: 14px; }
-    .chrono-grid-bottom { grid-template-columns: 1fr 1fr 1fr; }
-    .chrono-tile { padding: 16px 12px; border-radius: 16px; }
-    .chrono-number { font-size: clamp(1.5rem, 6vw, 2.2rem); }
+    .slot-box.slot-year { width: 34vw; }
+    .cinematic-bar { height: 42px; }
 }
 </style>
 </head>
-<body>
+<body class="intro-locked">
 
 <!-- FILM GRAIN -->
 <div class="film-grain" aria-hidden="true"></div>
@@ -1736,10 +1944,14 @@ body {
 <div id="progressBar"><div class="progress-dot"></div></div>
 
 <!-- SCENE COUNTER -->
-<div id="sceneCounter">01 / 08</div>
+<div id="sceneCounter" aria-live="polite">01 / 08</div>
 
-<!-- AMBIENT BACKGROUNDS (4 Floating Photo Discs) -->
+<!-- SKIP INTRO BUTTON -->
+<button type="button" id="skipIntroBtn" aria-label="تخطي المقدمة">تخطي ⏭</button>
+
+<!-- AMBIENT BACKGROUNDS -->
 <div class="ambient-layer" aria-hidden="true">
+    <div class="ambient-aurora"></div>
     <div class="ambient-bg ambient-bg-1"></div>
     <div class="ambient-bg ambient-bg-2"></div>
     <div class="ambient-bg ambient-bg-3"></div>
@@ -1776,17 +1988,17 @@ body {
     <p class="decrypt-name">يوستينا • 27 أغسطس 2026</p>
 
     <div class="slot-row" aria-live="polite" aria-label="التاريخ">
-        <div class="slot-box">
+        <div class="slot-box" id="slotBoxDay">
             <div class="slot-num" id="slotDay">00</div>
             <div class="slot-label">اليوم</div>
         </div>
         <div class="slot-divider" aria-hidden="true">/</div>
-        <div class="slot-box">
+        <div class="slot-box" id="slotBoxMonth">
             <div class="slot-num" id="slotMonth">00</div>
             <div class="slot-label">الشهر</div>
         </div>
         <div class="slot-divider" aria-hidden="true">/</div>
-        <div class="slot-box slot-year">
+        <div class="slot-box slot-year" id="slotBoxYear">
             <div class="slot-num" id="slotYear">0000</div>
             <div class="slot-label">العام</div>
         </div>
@@ -1809,14 +2021,14 @@ body {
         <p class="gift-subline">دوسي وافتحي ❤️</p>
     </div>
 
-    <button class="gift-cta" id="giftCtaBtn" onclick="trigger3DUnboxing(event)" aria-label="فتح الهدية">
+    <button type="button" class="gift-cta" id="giftCtaBtn" data-cursor-label="افتحي" aria-label="فتح الهدية">
         <span>🎁</span>
         <span>افتحي هديتك</span>
     </button>
 </div>
 
 <!-- ═══════════════════════════════════════════════════════
-     MAIN SCROLLY CONTAINER (Scenes 03–07)
+     MAIN SCROLLY CONTAINER (Scenes 03–08)
 ═══════════════════════════════════════════════════════ -->
 <div id="scrollyContainer" role="main">
 
@@ -1829,7 +2041,8 @@ body {
                     <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg"
                          alt="يوستينا"
                          class="hero-avatar-img"
-                         onclick="spawnPraise(event.clientX, event.clientY)">
+                         id="heroAvatarImg"
+                         data-cursor-label="دوسي ❤️">
                 </div>
                 <span class="hero-crown" aria-hidden="true">👑</span>
             </div>
@@ -1841,385 +2054,206 @@ body {
                 وشطارتك وشياكتك؟ دول <span>حكاية تانية</span>.
             </p>
 
-            <div class="hero-scroll-hint" aria-label="اسحب للأسفل">
+            <div class="hero-scroll-hint" aria-label="اسحبي للأسفل">
                 <div class="scroll-arrow"></div>
                 <span>اسحبي للأسفل</span>
             </div>
         </div>
     </section>
 
-
     <!-- SCENE 04: CINEMATIC PHOTO JOURNEY -->
-    <section id="scenePhotoJourney">
+    <section id="scenePhotoJourney" aria-label="رحلة الصور">
 
         <!-- Vertical Progress Nav -->
         <nav class="photo-progress-nav" id="photoProgressNav" aria-label="تنقل بين الصور">
-            <div class="prog-dot active" onclick="scrollToScene(0)" title="01"></div>
-            <div class="prog-dot" onclick="scrollToScene(1)" title="02"></div>
-            <div class="prog-dot" onclick="scrollToScene(2)" title="03"></div>
-            <div class="prog-dot" onclick="scrollToScene(3)" title="04"></div>
-            <div class="prog-dot" onclick="scrollToScene(4)" title="05"></div>
-            <div class="prog-dot" onclick="scrollToScene(5)" title="06"></div>
+            <button type="button" class="prog-dot active" data-scene="0" aria-label="الصورة 1"></button>
+            <button type="button" class="prog-dot" data-scene="1" aria-label="الصورة 2"></button>
+            <button type="button" class="prog-dot" data-scene="2" aria-label="الصورة 3"></button>
+            <button type="button" class="prog-dot" data-scene="3" aria-label="الصورة 4"></button>
+            <button type="button" class="prog-dot" data-scene="4" aria-label="الصورة 5"></button>
+            <button type="button" class="prog-dot" data-scene="5" aria-label="الصورة 6"></button>
         </nav>
 
-        <!-- ▌ SCENE 01 — SPLIT: text left / photo right ▌ -->
+        <!-- ▌ SCENE 01 — SPLIT: text right / photo left (RTL) ▌ -->
         <div class="photo-scene-section layout-split" id="photoScene0" aria-label="صورة 1">
-            <div class="photo-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.39%20PM.jpeg')" aria-hidden="true"></div>
-            <div class="photo-overlay" aria-hidden="true"></div>
+            <div class="scene-ambient-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.39%20PM.jpeg')" aria-hidden="true"></div>
+            <div class="scene-ambient-vignette" aria-hidden="true"></div>
             <div class="scene-number-bg" aria-hidden="true">01</div>
             <div class="scene-bar top-bar" aria-hidden="true"></div>
-            <div class="scene-bar bottom-bar" aria-hidden="true"></div>
-            <div class="photo-panel ps-panel-0">
-                <p class="ps-eyebrow">01 / 06 — Style</p>
-                <h2 class="ps-title"><span class="ps-title-inner">الشياكة؟</span></h2>
-                <span class="ps-line"></span>
-                <p class="ps-caption">دي من <span class="accent">غير منافسة</span>.<br>لما تدخل أي مكان حاسة إن في حاجة اتغيرت.</p>
-                <button class="ps-open-btn" onclick="openLightbox(0)" aria-label="تكبير الصورة">
-                    <span class="ps-open-icon">↗</span>
-                    <span>شوفي الصورة كاملة</span>
-                </button>
+
+            <div class="photo-scene-grid">
+                <div class="photo-panel">
+                    <p class="ps-eyebrow">01 / 06 — Style</p>
+                    <h2 class="ps-title">الشياكة؟</h2>
+                    <span class="ps-line"></span>
+                    <p class="ps-caption">دي من <span class="accent">غير منافسة</span>.<br>أول ما تدخل أي مكان، الجو كله بيتغير.</p>
+                    <button type="button" class="ps-open-btn" data-photo-index="0" data-cursor-label="تكبير" aria-label="شوفي الصورة كاملة">
+                        <span class="ps-open-icon">↗</span>
+                        <span>شوفي الصورة كاملة</span>
+                    </button>
+                </div>
+                <div class="photo-stage">
+                    <button type="button" class="photo-frame" data-photo-index="0" data-cursor-label="عرض" aria-label="عرض صورة الشياكة">
+                        <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.39%20PM.jpeg" alt="يوستينا - الشياكة" class="photo-frame-img">
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- ▌ SCENE 02 — FULL BLEED: text bottom ▌ -->
+        <!-- ▌ SCENE 02 — FULL SHOWCASE ▌ -->
         <div class="photo-scene-section layout-full" id="photoScene1" aria-label="صورة 2">
-            <div class="photo-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.40%20PM.jpeg')" aria-hidden="true"></div>
-            <div class="photo-overlay" aria-hidden="true"></div>
+            <div class="scene-ambient-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.40%20PM.jpeg')" aria-hidden="true"></div>
+            <div class="scene-ambient-vignette" aria-hidden="true"></div>
             <div class="scene-number-bg" aria-hidden="true">02</div>
             <div class="scene-bar top-bar" aria-hidden="true"></div>
-            <div class="photo-panel ps-panel-1">
-                <p class="ps-eyebrow">02 / 06 — Presence</p>
-                <h2 class="ps-title"><span class="ps-title-inner">حضورها؟</span></h2>
-                <span class="ps-line"></span>
-                <p class="ps-caption">بتملى <span class="accent">أي مكان</span> بهجة.<br>من غيرها المكان مش عارف يكتمل.</p>
-                <button class="ps-open-btn" onclick="openLightbox(1)" aria-label="تكبير الصورة">
-                    <span class="ps-open-icon">↗</span>
-                    <span>شوفي الصورة كاملة</span>
-                </button>
+
+            <div class="photo-scene-grid">
+                <div class="photo-stage">
+                    <button type="button" class="photo-frame" data-photo-index="1" data-cursor-label="عرض" aria-label="عرض صورة الحضور">
+                        <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.40%20PM.jpeg" alt="يوستينا - حضورها" class="photo-frame-img">
+                    </button>
+                </div>
+                <div class="photo-panel">
+                    <p class="ps-eyebrow">02 / 06 — Presence</p>
+                    <h2 class="ps-title">حضورها؟</h2>
+                    <span class="ps-line"></span>
+                    <p class="ps-caption">بتملى <span class="accent">أي مكان</span> بهجة.<br>من غيرها القعدة عمرها ما بتكمل.</p>
+                    <button type="button" class="ps-open-btn" data-photo-index="1" data-cursor-label="تكبير" aria-label="شوفي الصورة كاملة">
+                        <span class="ps-open-icon">↗</span>
+                        <span>شوفي الصورة كاملة</span>
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- ▌ SCENE 03 — CINEMATIC CENTER: blur reveal ▌ -->
+        <!-- ▌ SCENE 03 — CINEMATIC CENTER ▌ -->
         <div class="photo-scene-section layout-cinematic" id="photoScene2" aria-label="صورة 3">
-            <div class="photo-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM%20(1).jpeg'); background-position: center 30%;" aria-hidden="true"></div>
-            <div class="photo-overlay" aria-hidden="true"></div>
+            <div class="scene-ambient-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM%20(1).jpeg')" aria-hidden="true"></div>
+            <div class="scene-ambient-vignette" aria-hidden="true"></div>
             <div class="scene-number-bg" aria-hidden="true">03</div>
             <div class="scene-bar top-bar" aria-hidden="true"></div>
-            <div class="scene-bar bottom-bar" aria-hidden="true"></div>
-            <div class="photo-panel ps-panel-2">
-                <p class="ps-eyebrow">03 / 06 — Intelligence</p>
-                <h2 class="ps-title"><span class="ps-title-inner">شطارتها؟</span></h2>
-                <span class="ps-line"></span>
-                <p class="ps-caption">دي <span class="accent">حكاية تانية</span> خالص.<br>دماغ زي الألماظ ما بتنجرحش.</p>
-                <button class="ps-open-btn" onclick="openLightbox(2)" aria-label="تكبير الصورة">
-                    <span class="ps-open-icon">↗</span>
-                    <span>شوفي الصورة كاملة</span>
-                </button>
+
+            <div class="photo-scene-grid">
+                <div class="photo-stage">
+                    <button type="button" class="photo-frame" data-photo-index="2" data-cursor-label="عرض" aria-label="عرض صورة الشطارة">
+                        <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM%20(1).jpeg" alt="يوستينا - شطارتها" class="photo-frame-img">
+                    </button>
+                </div>
+                <div class="photo-panel">
+                    <p class="ps-eyebrow">03 / 06 — Intelligence</p>
+                    <h2 class="ps-title">شطارتها؟</h2>
+                    <span class="ps-line"></span>
+                    <p class="ps-caption">دي <span class="accent">حكاية تانية</span> خالص.<br>دماغ زي الألماظ دايماً سابقة بخطوة.</p>
+                    <button type="button" class="ps-open-btn" data-photo-index="2" data-cursor-label="تكبير" aria-label="شوفي الصورة كاملة">
+                        <span class="ps-open-icon">↗</span>
+                        <span>شوفي الصورة كاملة</span>
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- ▌ SCENE 04 — REVERSE: photo left / text right ▌ -->
+        <!-- ▌ SCENE 04 — REVERSE: photo right / text left (RTL) ▌ -->
         <div class="photo-scene-section layout-reverse" id="photoScene3" aria-label="صورة 4">
-            <div class="photo-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg')" aria-hidden="true"></div>
-            <div class="photo-overlay" aria-hidden="true"></div>
+            <div class="scene-ambient-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg')" aria-hidden="true"></div>
+            <div class="scene-ambient-vignette" aria-hidden="true"></div>
             <div class="scene-number-bg" aria-hidden="true">04</div>
             <div class="scene-bar top-bar" aria-hidden="true"></div>
-            <div class="scene-bar bottom-bar" aria-hidden="true"></div>
-            <div class="photo-panel ps-panel-3">
-                <p class="ps-eyebrow">04 / 06 — Joy</p>
-                <h2 class="ps-title"><span class="ps-title-inner">ضحكتها؟</span></h2>
-                <span class="ps-line"></span>
-                <p class="ps-caption">بتفرّج على <span class="accent">أي ضغط</span>.<br>لحظة بتضحك والدنيا بتتبدل.</p>
-                <button class="ps-open-btn" onclick="openLightbox(3)" aria-label="تكبير الصورة">
-                    <span class="ps-open-icon">↗</span>
-                    <span>شوفي الصورة كاملة</span>
-                </button>
+
+            <div class="photo-scene-grid">
+                <div class="photo-stage">
+                    <button type="button" class="photo-frame" data-photo-index="3" data-cursor-label="عرض" aria-label="عرض صورة الضحكة">
+                        <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg" alt="يوستينا - ضحكتها" class="photo-frame-img">
+                    </button>
+                </div>
+                <div class="photo-panel">
+                    <p class="ps-eyebrow">04 / 06 — Joy</p>
+                    <h2 class="ps-title">ضحكتها؟</h2>
+                    <span class="ps-line"></span>
+                    <p class="ps-caption">بتنسّيك <span class="accent">أي ضغط</span>.<br>لحظة ما بتضحك، الدنيا كلها بتتبدّل للأحلى.</p>
+                    <button type="button" class="ps-open-btn" data-photo-index="3" data-cursor-label="تكبير" aria-label="شوفي الصورة كاملة">
+                        <span class="ps-open-icon">↗</span>
+                        <span>شوفي الصورة كاملة</span>
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- ▌ SCENE 05 — SPLIT: text left / photo right ▌ -->
+        <!-- ▌ SCENE 05 — SPLIT: text right / photo left (RTL) ▌ -->
         <div class="photo-scene-section layout-split" id="photoScene4" aria-label="صورة 5">
-            <div class="photo-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM.jpeg')" aria-hidden="true"></div>
-            <div class="photo-overlay" aria-hidden="true"></div>
+            <div class="scene-ambient-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM.jpeg')" aria-hidden="true"></div>
+            <div class="scene-ambient-vignette" aria-hidden="true"></div>
             <div class="scene-number-bg" aria-hidden="true">05</div>
             <div class="scene-bar top-bar" aria-hidden="true"></div>
-            <div class="scene-bar bottom-bar" aria-hidden="true"></div>
-            <div class="photo-panel ps-panel-4">
-                <p class="ps-eyebrow">05 / 06 — Loyalty</p>
-                <h2 class="ps-title"><span class="ps-title-inner">جدعنتها؟</span></h2>
-                <span class="ps-line"></span>
-                <p class="ps-caption"><span class="accent">مش كلام</span>. مواقف.<br>موجودة لما محتاجها من غير كلام.</p>
-                <button class="ps-open-btn" onclick="openLightbox(4)" aria-label="تكبير الصورة">
-                    <span class="ps-open-icon">↗</span>
-                    <span>شوفي الصورة كاملة</span>
-                </button>
+
+            <div class="photo-scene-grid">
+                <div class="photo-panel">
+                    <p class="ps-eyebrow">05 / 06 — Loyalty</p>
+                    <h2 class="ps-title">جدعنتها؟</h2>
+                    <span class="ps-line"></span>
+                    <p class="ps-caption"><span class="accent">مش كلام</span>، مواقف.<br>موجودة وقت ما تحتاجها من غير ولا كلمة.</p>
+                    <button type="button" class="ps-open-btn" data-photo-index="4" data-cursor-label="تكبير" aria-label="شوفي الصورة كاملة">
+                        <span class="ps-open-icon">↗</span>
+                        <span>شوفي الصورة كاملة</span>
+                    </button>
+                </div>
+                <div class="photo-stage">
+                    <button type="button" class="photo-frame" data-photo-index="4" data-cursor-label="عرض" aria-label="عرض صورة الجدعنة">
+                        <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM.jpeg" alt="يوستينا - جدعنتها" class="photo-frame-img">
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- ▌ SCENE 06 — CINEMATIC FINAL ▌ -->
+        <!-- ▌ SCENE 06 — CINEMATIC FINAL (Corrected photo index 8!) ▌ -->
         <div class="photo-scene-section layout-cinematic" id="photoScene5" aria-label="صورة 6">
-            <div class="photo-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(4).jpeg'); background-position: center 20%;" aria-hidden="true"></div>
-            <div class="photo-overlay" aria-hidden="true"></div>
+            <div class="scene-ambient-bg" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(4).jpeg')" aria-hidden="true"></div>
+            <div class="scene-ambient-vignette" aria-hidden="true"></div>
             <div class="scene-number-bg" aria-hidden="true">27</div>
             <div class="scene-bar top-bar" aria-hidden="true"></div>
-            <div class="scene-bar bottom-bar" aria-hidden="true"></div>
-            <div class="photo-panel ps-panel-5">
-                <p class="ps-eyebrow">06 / 06 — Today</p>
-                <h2 class="ps-title"><span class="ps-title-inner">سنة 27...</span></h2>
-                <span class="ps-line"></span>
-                <p class="ps-caption">وكلها <span class="accent">حلوة كده</span>.<br>كل يوم زاد في الحلاوة على اللي قبله.</p>
-                <button class="ps-open-btn" onclick="openLightbox(5)" aria-label="تكبير الصورة">
-                    <span class="ps-open-icon">↗</span>
-                    <span>شوفي الصورة كاملة</span>
-                </button>
+
+            <div class="photo-scene-grid">
+                <div class="photo-stage">
+                    <button type="button" class="photo-frame" data-photo-index="8" data-cursor-label="عرض" aria-label="عرض صورة سنة 27">
+                        <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(4).jpeg" alt="يوستينا - سنة 27" class="photo-frame-img">
+                    </button>
+                </div>
+                <div class="photo-panel">
+                    <p class="ps-eyebrow">06 / 06 — Today</p>
+                    <h2 class="ps-title">سنة 27...</h2>
+                    <span class="ps-line"></span>
+                    <p class="ps-caption">وكلها <span class="accent">حلوة كده</span>.<br>كل سنة بتزيد جمال ونجاح على اللي قبلها.</p>
+                    <button type="button" class="ps-open-btn" data-photo-index="8" data-cursor-label="تكبير" aria-label="شوفي الصورة كاملة">
+                        <span class="ps-open-icon">↗</span>
+                        <span>شوفي الصورة كاملة</span>
+                    </button>
+                </div>
             </div>
         </div>
 
-        <!-- ════ FILM STRIP PHOTO REEL ════ -->
-        <div class="photo-reel-section" id="photoReelSection">
-            <div class="photo-reel-header">
-                <h2>شريط الذكريات ✦</h2>
-                <p>اسحبي وشوفي</p>
-                <span class="reel-scroll-hint">SCROLL TO EXPLORE</span>
-            </div>
+    </section><!-- end scenePhotoJourney -->
 
-            <!-- Top film holes -->
-            <div class="film-strip-holes" aria-hidden="true">
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-            </div>
+    <!-- SCENE 05: EDITORIAL GALLERY ALBUM -->
+    <section class="photo-reel-section" id="photoReelSection" aria-label="ألبوم الذكريات">
+        <div class="photo-reel-header">
+            <h2>ألبوم الذكريات ✦</h2>
+            <p>كل لقطة بتحكي حكاية — اضغطي على أي صورة لعرضها كاملة</p>
+            <span class="reel-scroll-hint">GALLERY ARCHIVE</span>
+        </div>
 
-            <div class="reel-track" id="reelTrack">
+        <div class="film-strip-perfs" aria-hidden="true"></div>
 
-                <div class="reel-card" onclick="openLightbox(0)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.39%20PM.jpeg" alt="لحظة 1" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">شياكة 👗</span>
-                        <div class="reel-title">ذوقها الراقي</div>
-                        <div class="reel-line">ملهاش زي ❤️</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">شياكة 👗</span>
-                        <div class="reel-title">ذوقها الراقي</div>
-                        <div class="reel-line">ملهاش زي ❤️</div>
-                    </div>
-                </div>
+        <div class="reel-viewport" id="reelViewport">
+            <div class="reel-track" id="reelTrack"></div>
+        </div>
 
-                <div class="reel-card" onclick="openLightbox(1)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.40%20PM.jpeg" alt="لحظة 2" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">حضور ✨</span>
-                        <div class="reel-title">بتملى المكان</div>
-                        <div class="reel-line">طاقة خاصة</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">حضور ✨</span>
-                        <div class="reel-title">بتملى المكان</div>
-                        <div class="reel-line">طاقة خاصة</div>
-                    </div>
-                </div>
+        <div class="film-strip-perfs" aria-hidden="true"></div>
 
-                <div class="reel-card" onclick="openLightbox(2)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM%20(1).jpeg" alt="لحظة 3" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">شطارة 💡</span>
-                        <div class="reel-title">دماغها ألماظ</div>
-                        <div class="reel-line">وشغلها أشطر</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">شطارة 💡</span>
-                        <div class="reel-title">دماغها ألماظ</div>
-                        <div class="reel-line">وشغلها أشطر</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(3)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg" alt="لحظة 4" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">ضحكة 🌟</span>
-                        <div class="reel-title">بتفرّج أي ضغط</div>
-                        <div class="reel-line">من أول ثانية</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">ضحكة 🌟</span>
-                        <div class="reel-title">بتفرّج أي ضغط</div>
-                        <div class="reel-line">من أول ثانية</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(4)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM.jpeg" alt="لحظة 5" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">أصل 🤝</span>
-                        <div class="reel-title">جدعنة حقيقية</div>
-                        <div class="reel-line">مش بس كلام</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">أصل 🤝</span>
-                        <div class="reel-title">جدعنة حقيقية</div>
-                        <div class="reel-line">مش بس كلام</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(5)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(1).jpeg" alt="لحظة 6" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">إبداع 🎨</span>
-                        <div class="reel-title">ملهوش حدود</div>
-                        <div class="reel-line">وطموحها أبعد</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">إبداع 🎨</span>
-                        <div class="reel-title">ملهوش حدود</div>
-                        <div class="reel-line">وطموحها أبعد</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(6)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(2).jpeg" alt="لحظة 7" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">جمال 🌸</span>
-                        <div class="reel-title">جمال من جوه وبرا</div>
-                        <div class="reel-line">النوع النادر</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">جمال 🌸</span>
-                        <div class="reel-title">جمال من جوه وبرا</div>
-                        <div class="reel-line">النوع النادر</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(7)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(3).jpeg" alt="لحظة 8" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">نجاح 👑</span>
-                        <div class="reel-title">ناجحة وشايلة</div>
-                        <div class="reel-line">بأعلى ذوق</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">نجاح 👑</span>
-                        <div class="reel-title">ناجحة وشايلة</div>
-                        <div class="reel-line">بأعلى ذوق</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(8)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(4).jpeg" alt="لحظة 9" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">دفا 💖</span>
-                        <div class="reel-title">روح حلوة</div>
-                        <div class="reel-line">بتدفّي أي مكان</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">دفا 💖</span>
-                        <div class="reel-title">روح حلوة</div>
-                        <div class="reel-line">بتدفّي أي مكان</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(9)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.46%20PM.jpeg" alt="لحظة 10" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">ذكاء ⚡</span>
-                        <div class="reel-title">فاهمة من الإيما</div>
-                        <div class="reel-line">وشاطرة فوق</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">ذكاء ⚡</span>
-                        <div class="reel-title">فاهمة من الإيما</div>
-                        <div class="reel-line">وشاطرة فوق</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(10)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.46%20PM%20(1).jpeg" alt="لحظة 11" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">سند 🌙</span>
-                        <div class="reel-title">موجودة وقت الشدة</div>
-                        <div class="reel-line">أجدع صاحبة</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">سند 🌙</span>
-                        <div class="reel-title">موجودة وقت الشدة</div>
-                        <div class="reel-line">أجدع صاحبة</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(11)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM%20(1).jpeg" alt="لحظة 12" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">طموح 🚀</span>
-                        <div class="reel-title">هدفها السما</div>
-                        <div class="reel-line">ومشيّها أثبت</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">طموح 🚀</span>
-                        <div class="reel-title">هدفها السما</div>
-                        <div class="reel-line">ومشيّها أثبت</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(12)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM%20(2).jpeg" alt="لحظة 13" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">سنة جديدة 🎂</span>
-                        <div class="reel-title">سنة 27 تبدأ</div>
-                        <div class="reel-line">وكلها حلوة</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">سنة جديدة 🎂</span>
-                        <div class="reel-title">سنة 27 تبدأ</div>
-                        <div class="reel-line">وكلها حلوة</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(13)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM.jpeg" alt="لحظة 14" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">فرح 🎉</span>
-                        <div class="reel-title">تستاهل كل حاجة</div>
-                        <div class="reel-line">حلوة بجد</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">فرح 🎉</span>
-                        <div class="reel-title">تستاهل كل حاجة</div>
-                        <div class="reel-line">حلوة بجد</div>
-                    </div>
-                </div>
-
-                <div class="reel-card" onclick="openLightbox(14)">
-                    <img src="WhatsApp%20Image%202026-08-26%20at%2010.01.48%20PM.jpeg" alt="لحظة 15" class="reel-card-img" loading="lazy">
-                    <div class="reel-card-overlay-fixed">
-                        <span class="reel-tag">محبة ❤️</span>
-                        <div class="reel-title">بفتخر بيكي دايماً</div>
-                        <div class="reel-line">كل سنة ونتى طيبة</div>
-                    </div>
-                    <div class="reel-card-overlay">
-                        <span class="reel-tag">محبة ❤️</span>
-                        <div class="reel-title">بفتخر بيكي دايماً</div>
-                        <div class="reel-line">كل سنة ونتى طيبة</div>
-                    </div>
-                </div>
-
-            </div>
-
-            <!-- Bottom film holes -->
-            <div class="film-strip-holes bottom" aria-hidden="true">
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-                <div class="film-hole"></div><div class="film-hole"></div><div class="film-hole"></div>
-            </div>
+        <div class="reel-progress-wrap" aria-hidden="true">
+            <div class="reel-progress-fill" id="reelProgressFill"></div>
         </div>
     </section>
 
-    <!-- SCENE 05: LIVE CHRONOMETER -->
+    <!-- SCENE 06: LIVE CHRONOMETER -->
     <section id="sceneChrono" role="region" aria-label="عداد العمر">
         <div class="section-ambient-photo" aria-hidden="true">
             <div class="section-ambient-photo-img" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(2).jpeg');"></div>
@@ -2228,30 +2262,30 @@ body {
             <p class="chrono-eyebrow">EST. 27 AUGUST 1999</p>
             <h2 class="chrono-headline">عارفة يعني إيه <span style="color:var(--gold-pure)">27 سنة</span>؟</h2>
             <p class="chrono-sub">
-                مش أرقام على التقويم...<br>
+                مش مجرد أرقام على التقويم...<br>
                 دي <span>مسيرة أجدع بنت عرفتها</span>.
             </p>
 
             <div class="chrono-grid">
-                <div class="chrono-tile" onclick="spawnPraise(event.clientX, event.clientY)">
+                <div class="chrono-tile" role="button" tabindex="0" data-cursor-label="تستاهلي ❤️">
                     <div class="chrono-icon">👑</div>
                     <span class="chrono-number" id="liveYears">27</span>
                     <div class="chrono-label">سنة شياكة وإبداع</div>
-                    <div class="chrono-micro">27 سنة من التألق الحقيقي</div>
+                    <div class="chrono-micro">سنين من التألق الحقيقي</div>
                 </div>
-                <div class="chrono-tile" onclick="spawnPraise(event.clientX, event.clientY)">
+                <div class="chrono-tile" role="button" tabindex="0" data-cursor-label="تستاهلي ❤️">
                     <div class="chrono-icon">🌙</div>
                     <span class="chrono-number rose" id="liveMonths">324</span>
                     <div class="chrono-label">شهر وسط ناس بتحبها</div>
-                    <div class="chrono-micro">كل شهر بيزيدها أحسن</div>
+                    <div class="chrono-micro">كل شهر بيزيدها نور</div>
                 </div>
-                <div class="chrono-tile" onclick="spawnPraise(event.clientX, event.clientY)">
+                <div class="chrono-tile" role="button" tabindex="0" data-cursor-label="تستاهلي ❤️">
                     <div class="chrono-icon">☀️</div>
                     <span class="chrono-number" id="liveDays">9,861</span>
                     <div class="chrono-label">يوم جدعنة وأصل</div>
                     <div class="chrono-micro">كل يوم بتكبر وبتتألق</div>
                 </div>
-                <div class="chrono-tile" onclick="spawnPraise(event.clientX, event.clientY)">
+                <div class="chrono-tile" role="button" tabindex="0" data-cursor-label="تستاهلي ❤️">
                     <div class="chrono-icon">⏰</div>
                     <span class="chrono-number rose" id="liveHours">236,686</span>
                     <div class="chrono-label">ساعة بهجة وطاقة</div>
@@ -2260,20 +2294,22 @@ body {
             </div>
 
             <div class="chrono-grid-bottom">
-                <div class="chrono-tile" style="grid-column:1 / -1; background: linear-gradient(160deg, rgba(30,4,56,0.95) 0%, rgba(12,2,24,0.98) 100%);">
-                    <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap: 24px;">
-                        <div>
-                            <span class="chrono-number" id="liveMinutes" style="font-size:clamp(1.6rem,4vw,2.8rem)">14,201,169</span>
-                            <div class="chrono-label">دقيقة عشتيها ❤️</div>
-                            <div class="chrono-micro">وكل دقيقة ليها قيمة</div>
-                        </div>
-                        <div>
-                            <span class="chrono-number rose" id="liveSeconds" style="font-size:clamp(1.6rem,4vw,2.8rem)">852,070,162</span>
-                            <div class="chrono-label">ثانية من النعمة ⚡</div>
-                            <div class="chrono-micro">والاللي جاي أحلى بكتير</div>
-                        </div>
-                    </div>
+                <div class="chrono-tile" role="button" tabindex="0" data-cursor-label="تستاهلي ❤️">
+                    <div class="chrono-icon">💖</div>
+                    <span class="chrono-number" id="liveMinutes">14,201,169</span>
+                    <div class="chrono-label">دقيقة عشتيها ❤️</div>
+                    <div class="chrono-micro">وكل دقيقة ليها قيمة</div>
                 </div>
+                <div class="chrono-tile" role="button" tabindex="0" data-cursor-label="تستاهلي ❤️">
+                    <div class="chrono-icon">⚡</div>
+                    <span class="chrono-number rose" id="liveSeconds">852,070,162</span>
+                    <div class="chrono-label">ثانية من النعمة ⚡</div>
+                    <div class="chrono-micro">واللي جاي أحلى بكتير</div>
+                </div>
+            </div>
+
+            <div class="chrono-live-breakdown" id="chronoBreakdown" aria-live="polite">
+                27 سنة من النور والتألق
             </div>
 
             <p class="chrono-note">
@@ -2283,21 +2319,19 @@ body {
         </div>
     </section>
 
-    <!-- SCENE 06: ROYAL CINEMATIC LETTER -->
+    <!-- SCENE 07: ROYAL CINEMATIC LETTER -->
     <section id="sceneLetter" role="region" aria-label="رسالة شخصية">
         <div class="section-ambient-photo" aria-hidden="true">
             <div class="section-ambient-photo-img" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.46%20PM%20(1).jpeg');"></div>
         </div>
         <div class="letter-paper">
-            <!-- Corner Filigree Ornaments -->
             <div class="letter-corner top-right" aria-hidden="true">✦</div>
             <div class="letter-corner top-left" aria-hidden="true">✦</div>
             <div class="letter-corner bot-right" aria-hidden="true">✦</div>
             <div class="letter-corner bot-left" aria-hidden="true">✦</div>
 
-            <!-- 3D Wax Seal with Royal Ribbon -->
             <div class="wax-seal-wrapper">
-                <div class="wax-seal" onclick="breakSeal(event)" title="كسر الختم الملكي" role="button" tabindex="0" aria-label="كسر ختم الشمع">Y27</div>
+                <button type="button" class="wax-seal" id="waxSealBtn" title="اكسر الختم الملكي" data-cursor-label="افتحي الختم" aria-label="اكسر ختم الشمع">Y27</button>
                 <div class="wax-ribbon" aria-hidden="true">
                     <div class="wax-ribbon-tail"></div>
                     <div class="wax-ribbon-tail"></div>
@@ -2305,17 +2339,12 @@ body {
             </div>
 
             <div id="letterLines">
-                <span class="letter-line accent-line" data-delay="0">« يا يوستينا... »</span>
-                <span class="letter-line" data-delay="400"> </span>
-                <span class="letter-line" data-delay="700">في ناس وجودها بيعدّي في الدنيا عادي.</span>
-                <span class="letter-line" data-delay="1200">وفي ناس وجودها بيفرّق ويخلّي المكان ينور.</span>
-                <span class="letter-line" data-delay="1900"> </span>
-                <span class="letter-line accent-line" data-delay="2400">انتى من الناس اللي وجودها بيفرّق من القلب.</span>
-                <span class="letter-line" data-delay="3100"> </span>
-                <span class="letter-line" data-delay="3600">في الشغل، في الكلام، وفي المواقف اللي بتثبت الأصل.</span>
-                <span class="letter-line" data-delay="4200">شطارتك وذوقك وجدعنتك وروحك الحلوة... دي نعمة كبيرة.</span>
-                <span class="letter-line" data-delay="4900"> </span>
-                <span class="letter-line accent-line" data-delay="5500">كل سنة ونتى طيبة وناجحة ومبسوطة يا غالية ❤️</span>
+                <p class="letter-line accent-line" data-delay="0">« يا يوستينا... »</p>
+                <p class="letter-line" data-delay="450">في ناس وجودها بيعدّي في الدنيا عادي، وفي ناس وجودها بيفرّق ويخلّي المكان ينور.</p>
+                <p class="letter-line accent-line" data-delay="1050">إنتِ من الناس اللي وجودها بيفرّق من القلب.</p>
+                <p class="letter-line" data-delay="1650">في الشغل، في الكلام، وفي المواقف اللي بتثبت الأصل.</p>
+                <p class="letter-line" data-delay="2250">شطارتك وذوقك وجدعنتك وروحك الحلوة... دي نعمة كبيرة.</p>
+                <p class="letter-line accent-line" data-delay="2850">كل سنة وإنتِ طيبة وناجحة ومبسوطة يا غالية ❤️</p>
             </div>
 
             <div class="letter-signature" id="letterSig">
@@ -2325,30 +2354,31 @@ body {
         </div>
     </section>
 
-    <!-- SCENE 07: CAKE & FINALE -->
+    <!-- SCENE 08: CAKE & FINALE -->
     <section id="sceneCake" role="region" aria-label="التورتة والاحتفال">
         <div class="section-ambient-photo" aria-hidden="true">
             <div class="section-ambient-photo-img" style="background-image: url('WhatsApp%20Image%202026-08-26%20at%2010.01.48%20PM.jpeg');"></div>
         </div>
         <div class="cake-inner">
-            <p class="cake-eyebrow">27 أغسطس 2026 • يوستينا</p>
+            <p class="cake-eyebrow">27 أغسطس • يوستينا</p>
             <h2 class="cake-headline">دلوقتي بقى...</h2>
             <p class="cake-sub">اتمني أمنية من قلبك وافتحي أحلامك 🕯️</p>
 
-            <button class="btn-candle" id="blowBtn" onclick="blowCandles(event)" aria-label="إطفاء الشموع">
+            <button type="button" class="btn-candle" id="blowBtn" data-cursor-label="اتمني 🕯️" aria-label="إطفاء الشموع">
                 <span>🎂</span>
                 <span>اطفي الشموع</span>
             </button>
 
             <div class="final-text" id="finalText">
                 <h2 class="final-big">
-                    كل سنة ونتى طيبة<br>
+                    كل سنة وإنتِ طيبة<br>
                     يا يوستينا <span class="rose">❤️</span>
                 </h2>
                 <p class="final-small">
                     27 سنة من الحكايات والنجاح...<br>
                     <span>واللي جاي أحلى بكتير وأعظم.</span>
                 </p>
+                <button type="button" class="btn-replay" id="replayBtn">العودة لبداية الرحلة ↑</button>
             </div>
         </div>
     </section>
@@ -2358,36 +2388,49 @@ body {
 <!-- AUDIO -->
 <audio id="bgAudio" src="birthday_music.webm" preload="auto" loop></audio>
 
-<!-- FLOATING AUDIO DOCK (Micro Pill) -->
-<div class="audio-dock" id="audioDock" onclick="toggleMusic()" role="region" aria-label="تحكم الموسيقى">
-    <div class="audio-btn" id="audioBtn" aria-label="تشغيل الموسيقى">
+<!-- FLOATING AUDIO DOCK -->
+<button type="button" class="audio-dock" id="audioDock" aria-pressed="false" aria-label="تشغيل أو إيقاف الموسيقى">
+    <span class="audio-btn" id="audioBtn" aria-hidden="true">
         <span id="audioBtnIcon">🎵</span>
-    </div>
-    <div class="eq-bars" id="eqBars">
-        <div class="eq-bar"></div>
-        <div class="eq-bar"></div>
-        <div class="eq-bar"></div>
-        <div class="eq-bar"></div>
-    </div>
-    <span class="audio-label" id="audioLabel">شغال 🎶</span>
-</div>
+    </span>
+    <span class="eq-bars" id="eqBars" aria-hidden="true">
+        <span class="eq-bar"></span>
+        <span class="eq-bar"></span>
+        <span class="eq-bar"></span>
+        <span class="eq-bar"></span>
+    </span>
+    <span class="audio-label" id="audioLabel">الموسيقى</span>
+</button>
 
 <!-- CINEMATIC LIGHTBOX -->
-<div id="lightbox" onclick="closeLightbox()" role="dialog" aria-modal="true" aria-label="عرض الصورة">
-    <div class="lightbox-wrap" onclick="event.stopPropagation()">
-        <img src="" id="lbImg" alt="صورة يوستينا" class="lightbox-img">
+<div id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" aria-hidden="true">
+    <div class="lightbox-wrap" id="lightboxWrap">
+        <div class="lb-topbar">
+            <span class="lb-counter" id="lbCounter">1 / 15</span>
+            <button type="button" class="lb-close-x" id="lbCloseX" aria-label="إغلاق">×</button>
+        </div>
+        <div class="lightbox-media" id="lightboxMedia">
+            <img src="" id="lbImg" alt="صورة يوستينا" class="lightbox-img">
+        </div>
         <div class="lightbox-nav">
-            <button class="lb-nav-btn" onclick="lbNav(-1)" aria-label="صورة سابقة">‹</button>
-            <button class="lb-nav-btn" onclick="lbNav(1)" aria-label="صورة تالية">›</button>
+            <button type="button" class="lb-nav-btn" id="lbPrevBtn" aria-label="الصورة السابقة">→</button>
+            <button type="button" class="lb-nav-btn" id="lbNextBtn" aria-label="الصورة التالية">←</button>
         </div>
         <div class="lightbox-title" id="lbTitle"></div>
         <div class="lightbox-desc" id="lbDesc"></div>
-        <button class="lb-close" onclick="closeLightbox()" aria-label="إغلاق">تسلمي يا غالية ❤️</button>
+        <button type="button" class="lb-close" id="lbCloseBtn" aria-label="إغلاق">تسلمي يا غالية ❤️</button>
     </div>
 </div>
 
 <script>
-gsap.registerPlugin(ScrollTrigger);
+const hasGSAP = typeof gsap !== 'undefined';
+const hasScrollTrigger = typeof ScrollTrigger !== 'undefined';
+const hasTHREE = typeof THREE !== 'undefined';
+const hasConfetti = typeof confetti !== 'undefined';
+
+if (hasGSAP && hasScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+}
 
 /* ══════════════════════════════════════════════════════
    ⚙️ CENTRAL CONFIG
@@ -2401,24 +2444,24 @@ const CONFIG = {
 };
 
 /* ══════════════════════════════════════════════════════
-   📸 PHOTO DATA — ALL 15 PHOTOS
+   📸 PHOTO DATA — ALL 15 PHOTOS (Single Source of Truth)
 ══════════════════════════════════════════════════════ */
 const PHOTOS = [
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.39%20PM.jpeg',    title: 'الشياكة دي من غير منافسة 👗', desc: 'ذوقها وأناقتها؟ حكاية لوحدها.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.40%20PM.jpeg',    title: 'حضورها بيملى أي مكان ✨',     desc: 'طاقتها الإيجابية بتفرّق.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM%20(1).jpeg', title: 'دماغها ألماظ وشطارتها ملهاش حدود 💡', desc: 'شغلها الرايق بيخلي كل حاجة أسهل.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg',    title: 'ضحكتها بتفرّج على أي ضغط 🌙', desc: 'من أول ثانية بتعدّي طاقة إيجابية.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM.jpeg',    title: 'صاحبة مواقف وجدعنة حقيقية 🤝', desc: 'مش بس كلام — أخت بالفعل.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(1).jpeg', title: 'إبداعها ملهوش حدود وطموحها أبعد 🎨', desc: 'دايماً بتكسر التوقعات.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(2).jpeg', title: 'جمال من جوه وبرا 🌸',         desc: 'النوع النادر اللي بيفرّق.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(3).jpeg', title: 'ناجحة وشايلة بأعلى ذوق 👑', desc: 'وكل نجاح بيجي تاني وتالت.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(4).jpeg', title: 'روحها الحلوة بتدفّي أي مكان 💖', desc: 'وجودها نعمة وبركة.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.46%20PM.jpeg',    title: 'فاهمة من الإيما وشاطرة فوق ⚡', desc: 'زميلة أحلامك في الشغل.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.46%20PM%20(1).jpeg', title: 'موجودة وقت الشدة دايماً 🌙', desc: 'ده المعنى الحقيقي للصداقة.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM%20(1).jpeg', title: 'هدفها السما ومشيّها أثبت 🚀', desc: 'طموح حقيقي ومش بيوقف.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM%20(2).jpeg', title: 'سنة 27 بتبدأ بكل الخير 🎂',  desc: 'واللي جاي أحلى بكتير.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM.jpeg',    title: 'تستاهل كل حاجة حلوة في الدنيا 🎉', desc: 'كل سنة وإنتِى أحسن.' },
-    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.48%20PM.jpeg',    title: 'بفتخر بيكي دايماً يا يوستينا ❤️', desc: 'وعقبال سنين كتير كلها فرحة ونجاح.' }
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.39%20PM.jpeg',      scale: 1.03, pos: 'center 18%', origin: 'center 25%', tag: 'شياكة 👗',     reelTitle: 'ذوقها الراقي',       reelLine: 'ملهاش زي ❤️',           title: 'الشياكة دي من غير منافسة 👗',         desc: 'ذوقها وأناقتها؟ حكاية لوحدها.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.40%20PM.jpeg',      scale: 1.48, pos: 'center 12%', origin: 'center 18%', tag: 'حضور ✨',      reelTitle: 'بتملى المكان',       reelLine: 'طاقة خاصة',              title: 'حضورها بيملى أي مكان ✨',             desc: 'طاقتها الإيجابية بتفرّق في كل لحظة.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM%20(1).jpeg', scale: 1.15, pos: 'center 42%', origin: 'center 40%', tag: 'شطارة 💡',     reelTitle: 'دماغها ألماظ',      reelLine: 'وشغلها أشطر',            title: 'دماغها ألماظ وشطارتها ملهاش حدود 💡', desc: 'شغلها الرايق بيخلّي كل حاجة أسهل.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.44%20PM.jpeg',      scale: 1.03, pos: 'center 20%', origin: 'center 25%', tag: 'ضحكة 🌟',      reelTitle: 'بتنسّي أي ضغط',     reelLine: 'من أول ثانية',           title: 'ضحكتها بتنسّيك أي ضغط 🌙',          desc: 'من أول ثانية بتعدّي طاقة إيجابية.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM.jpeg',      scale: 1.15, pos: 'center 42%', origin: 'center 40%', tag: 'أصل 🤝',       reelTitle: 'جدعنة حقيقية',       reelLine: 'مش بس كلام',             title: 'صاحبة مواقف وجدعنة حقيقية 🤝',      desc: 'مش بس كلام — أخت بالفعل.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(1).jpeg', scale: 1.03, pos: 'center 22%', origin: 'center 25%', tag: 'إبداع 🎨',     reelTitle: 'ملهوش حدود',         reelLine: 'وطموحها أبعد',           title: 'إبداعها ملهوش حدود وطموحها أبعد 🎨', desc: 'دايماً بتكسر التوقعات.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(2).jpeg', scale: 1.03, pos: 'center 20%', origin: 'center 25%', tag: 'جمال 🌸',      reelTitle: 'جمال من جوه وبرا',   reelLine: 'النوع النادر',           title: 'جمال من جوه وبرا 🌸',                desc: 'النوع النادر اللي بيفرّق.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(3).jpeg', scale: 1.38, pos: 'center 14%', origin: 'center 20%', tag: 'نجاح 👑',      reelTitle: 'ناجحة ومتألقة',      reelLine: 'بأعلى ذوق',              title: 'ناجحة ومتألقة بأعلى ذوق 👑',        desc: 'وكل نجاح بيجي وراه نجاح أكبر.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.45%20PM%20(4).jpeg', scale: 1.03, pos: 'center 18%', origin: 'center 22%', tag: 'دفا 💖',       reelTitle: 'روح حلوة',           reelLine: 'بتدفّي أي مكان',         title: 'روحها الحلوة بتدفّي أي مكان 💖',    desc: 'وجودها نعمة وبركة حقيقية.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.46%20PM.jpeg',      scale: 1.03, pos: 'center 18%', origin: 'center 22%', tag: 'ذكاء ⚡',      reelTitle: 'بتفهمها وهي طايرة', reelLine: 'وشاطرة فوق الوصف',      title: 'بتفهمها وهي طايرة وشاطرة فوق الوصف ⚡', desc: 'زميلة أحلامك في أي شغل.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.46%20PM%20(1).jpeg', scale: 1.38, pos: 'center 14%', origin: 'center 20%', tag: 'سند 🌙',       reelTitle: 'موجودة وقت الشدة',   reelLine: 'أجدع صاحبة',             title: 'موجودة وقت الشدة دايماً 🌙',         desc: 'ده المعنى الحقيقي للصداقة.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM%20(1).jpeg', scale: 1.03, pos: 'center 20%', origin: 'center 25%', tag: 'طموح 🚀',      reelTitle: 'هدفها السما',        reelLine: 'وخطوتها ثابتة',          title: 'هدفها السما وخطوتها ثابتة 🚀',       desc: 'طموح حقيقي ومش بيوقف أبداً.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM%20(2).jpeg', scale: 1.24, pos: 'center 14%', origin: 'center 20%', tag: 'سنة جديدة 🎂', reelTitle: 'سنة 27 تبدأ',        reelLine: 'وكلها حلوة',             title: 'سنة 27 بتبدأ بكل الخير 🎂',          desc: 'واللي جاي أحلى بكتير.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.47%20PM.jpeg',      scale: 1.03, pos: 'center 20%', origin: 'center 25%', tag: 'فرح 🎉',       reelTitle: 'تستاهلي كل حاجة',    reelLine: 'حلوة بجد',               title: 'تستاهلي كل حاجة حلوة في الدنيا 🎉',  desc: 'كل سنة وإنتِ أحسن وأنجح.' },
+    { src: 'WhatsApp%20Image%202026-08-26%20at%2010.01.48%20PM.jpeg',      scale: 1.32, pos: 'center 14%', origin: 'center 20%', tag: 'محبة ❤️',      reelTitle: 'بفتخر بيكي دايماً',   reelLine: 'كل سنة وإنتِ طيبة',     title: 'بفتخر بيكي دايماً يا يوستينا ❤️',    desc: 'وعقبال سنين كتير كلها فرحة ونجاح.' }
 ];
 
 const PRAISES = [
@@ -2430,162 +2473,304 @@ const PRAISES = [
     'وجودها بيفرّق! ❤️'
 ];
 
-/* ══════════════════════════════════════════════════════
-   🖱️ CURSOR ENGINE
-══════════════════════════════════════════════════════ */
-const cursorDot  = document.getElementById('cursorDot');
-const cursorRing = document.getElementById('cursorRing');
-const cursorLbl  = document.getElementById('cursorLabel');
-let mX = innerWidth/2, mY = innerHeight/2;
-let rX = mX, rY = mY;
+function applyPhotoCropVars(imgEl, photo) {
+    if (!imgEl || !photo) return;
+    imgEl.style.setProperty('--img-scale', String(photo.scale || 1));
+    imgEl.style.setProperty('--img-pos', photo.pos || 'center 18%');
+    imgEl.style.setProperty('--img-origin', photo.origin || 'center 25%');
+}
 
-window.addEventListener('mousemove', e => {
-    mX = e.clientX; mY = e.clientY;
-    cursorDot.style.left = mX + 'px';
-    cursorDot.style.top  = mY + 'px';
-    cursorLbl.style.left = mX + 'px';
-    cursorLbl.style.top  = mY + 'px';
+/* Apply smart borderless framing to all 6 scene portraits */
+document.querySelectorAll('.photo-frame').forEach((btn) => {
+    const idx = parseInt(btn.dataset.photoIndex, 10);
+    const img = btn.querySelector('.photo-frame-img');
+    if (!Number.isNaN(idx) && PHOTOS[idx]) applyPhotoCropVars(img, PHOTOS[idx]);
 });
-(function animCursor() {
-    rX += (mX - rX) * 0.14;
-    rY += (mY - rY) * 0.14;
-    cursorRing.style.left = rX + 'px';
-    cursorRing.style.top  = rY + 'px';
-    requestAnimationFrame(animCursor);
+
+/* Build Borderless Editorial Gallery Plates from PHOTOS */
+(function buildReelCards() {
+    const track = document.getElementById('reelTrack');
+    if (!track) return;
+    PHOTOS.forEach((p, idx) => {
+        const card = document.createElement('div');
+        card.className = 'reel-card';
+        card.setAttribute('role', 'button');
+        card.setAttribute('tabindex', '0');
+        card.dataset.photoIndex = String(idx);
+        card.dataset.cursorLabel = 'عرض الصورة';
+        card.setAttribute('aria-label', `${p.reelTitle} - ${p.reelLine}`);
+        card.innerHTML = `
+            <div class="reel-media-wrap">
+                <img src="${p.src}" alt="لقطة ${idx + 1} - ${p.reelTitle}" class="reel-card-img" loading="lazy">
+            </div>
+            <div class="reel-card-caption">
+                <div class="reel-meta-row">
+                    <span class="reel-tag">${p.tag}</span>
+                    <span class="reel-num">${String(idx + 1).padStart(2, '0')}</span>
+                </div>
+                <div class="reel-title">${p.reelTitle}</div>
+                <div class="reel-line">${p.reelLine}</div>
+            </div>
+        `;
+        applyPhotoCropVars(card.querySelector('.reel-card-img'), p);
+        card.addEventListener('click', () => openLightbox(idx, card));
+        card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                openLightbox(idx, card);
+            }
+        });
+        track.appendChild(card);
+    });
 })();
 
-function setCursorHover(label) {
-    cursorRing.classList.add('hover');
-    if (label) { cursorLbl.textContent = label; cursorLbl.classList.add('visible'); }
+function setSceneCounter(num) {
+    const el = document.getElementById('sceneCounter');
+    if (el) el.textContent = `${String(num).padStart(2, '0')} / ${String(CONFIG.sceneCount).padStart(2, '0')}`;
 }
-function clearCursorHover() {
-    cursorRing.classList.remove('hover');
-    cursorLbl.classList.remove('visible');
-}
-
-document.querySelectorAll('.gift-cta, .photo-click-hint, .reel-card, .btn-candle, .wax-seal, .hero-avatar-img').forEach(el => {
-    el.addEventListener('mouseenter', () => setCursorHover(el.dataset.cursorLabel || ''));
-    el.addEventListener('mouseleave', clearCursorHover);
-});
 
 /* ══════════════════════════════════════════════════════
-   📊 PROGRESS BAR
+   🖱️ CURSOR ENGINE (Fine Pointer + Motion Safe Only)
+══════════════════════════════════════════════════════ */
+(function initCursor() {
+    const isFine = window.matchMedia('(pointer: fine)').matches;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!isFine || reduced) return;
+
+    const cursorDot  = document.getElementById('cursorDot');
+    const cursorRing = document.getElementById('cursorRing');
+    const cursorLbl  = document.getElementById('cursorLabel');
+    if (!cursorDot || !cursorRing || !cursorLbl) return;
+
+    let mX = innerWidth / 2, mY = innerHeight / 2;
+    let rX = mX, rY = mY;
+    let started = false;
+
+    window.addEventListener('mousemove', (e) => {
+        mX = e.clientX; mY = e.clientY;
+        if (!started) {
+            started = true;
+            rX = mX; rY = mY;
+            cursorDot.classList.add('active');
+            cursorRing.classList.add('active');
+        }
+        cursorDot.style.left = mX + 'px';
+        cursorDot.style.top  = mY + 'px';
+        cursorLbl.style.left = mX + 'px';
+        cursorLbl.style.top  = mY + 'px';
+    });
+
+    document.addEventListener('mouseleave', () => {
+        cursorDot.classList.remove('active');
+        cursorRing.classList.remove('active');
+        cursorRing.classList.remove('hover');
+        cursorLbl.classList.remove('visible');
+        started = false;
+    });
+
+    const hoverSelector = 'button, a, .reel-card, .chrono-tile, .prog-dot, .hero-avatar-img, .wax-seal, .photo-frame';
+    document.addEventListener('mouseover', (e) => {
+        const target = e.target.closest(hoverSelector);
+        if (!target) return;
+        cursorRing.classList.add('hover');
+        const label = target.dataset.cursorLabel;
+        if (label) {
+            cursorLbl.textContent = label;
+            cursorLbl.classList.add('visible');
+        }
+    });
+    document.addEventListener('mouseout', (e) => {
+        const target = e.target.closest(hoverSelector);
+        if (!target) return;
+        const related = e.relatedTarget ? e.relatedTarget.closest(hoverSelector) : null;
+        if (!related) {
+            cursorRing.classList.remove('hover');
+            cursorLbl.classList.remove('visible');
+        }
+    });
+
+    (function animCursor() {
+        rX += (mX - rX) * 0.16;
+        rY += (mY - rY) * 0.16;
+        cursorRing.style.left = rX + 'px';
+        cursorRing.style.top  = rY + 'px';
+        requestAnimationFrame(animCursor);
+    })();
+})();
+
+/* ══════════════════════════════════════════════════════
+   📊 SCROLL PROGRESS BAR
 ══════════════════════════════════════════════════════ */
 window.addEventListener('scroll', () => {
     const h = document.documentElement.scrollHeight - window.innerHeight;
-    if (h > 0) {
-        const pct = (scrollY / h) * 100;
-        document.getElementById('progressBar').style.width = pct + '%';
+    const bar = document.getElementById('progressBar');
+    if (bar && h > 0) {
+        const pct = Math.min(100, Math.max(0, (window.scrollY / h) * 100));
+        bar.style.width = pct + '%';
     }
 });
 
 /* ══════════════════════════════════════════════════════
-   🎬 SCENE 00: CINEMATIC FILM OPENING
+   🎬 SCENE 00 & 01: INTRO + SEQUENTIAL DATE DECRYPTION
 ══════════════════════════════════════════════════════ */
+const introTimers = [];
+let introIntervals = [];
+let introCompleted = false;
+
+function scheduleIntro(fn, delay) {
+    const id = setTimeout(fn, delay);
+    introTimers.push(id);
+    return id;
+}
+
+function showGiftStage() {
+    if (introCompleted) return;
+    introCompleted = true;
+    introTimers.forEach(clearTimeout);
+    introIntervals.forEach(clearInterval);
+
+    document.getElementById('filmOpening')?.classList.add('fade-out');
+    document.getElementById('dateDecryptionStage')?.classList.add('fade-out');
+    document.getElementById('skipIntroBtn')?.classList.remove('visible');
+
+    const gs = document.getElementById('giftStage');
+    if (gs) gs.classList.add('active');
+    setSceneCounter(2);
+    document.getElementById('sceneCounter')?.classList.add('visible');
+}
+
+document.getElementById('skipIntroBtn')?.addEventListener('click', showGiftStage);
+
 (function runFilmOpening() {
     const line1 = document.getElementById('filmLine1');
     const line2 = document.getElementById('filmLine2');
     const line3 = document.getElementById('filmLine3');
     const orn   = document.getElementById('filmOrnament');
+    const skip  = document.getElementById('skipIntroBtn');
 
-    setTimeout(() => line1.classList.add('revealed'), 400);
-    setTimeout(() => line2.classList.add('revealed'), 1300);
-    setTimeout(() => line3.classList.add('revealed'), 2300);
-    setTimeout(() => orn.classList.add('revealed'),   2800);
+    setSceneCounter(1);
 
-    // Transition to date decryption
-    setTimeout(() => {
-        document.getElementById('filmOpening').classList.add('fade-out');
-        const dd = document.getElementById('dateDecryptionStage');
-        dd.classList.add('active');
+    scheduleIntro(() => line1?.classList.add('revealed'), 350);
+    scheduleIntro(() => skip?.classList.add('visible'), 1000);
+    scheduleIntro(() => line2?.classList.add('revealed'), 1150);
+    scheduleIntro(() => line3?.classList.add('revealed'), 2050);
+    scheduleIntro(() => orn?.classList.add('revealed'),   2550);
+
+    scheduleIntro(() => {
+        if (introCompleted) return;
+        document.getElementById('filmOpening')?.classList.add('fade-out');
+        document.getElementById('dateDecryptionStage')?.classList.add('active');
+        document.getElementById('sceneCounter')?.classList.add('visible');
         startDateDecryption();
-    }, 3800);
+    }, 3400);
 })();
 
-/* ══════════════════════════════════════════════════════
-   🔢 SCENE 01: DATE DECRYPTION (3-Second Slot Machine)
-══════════════════════════════════════════════════════ */
 function startDateDecryption() {
     const slotDay   = document.getElementById('slotDay');
     const slotMonth = document.getElementById('slotMonth');
     const slotYear  = document.getElementById('slotYear');
+    const boxDay    = document.getElementById('slotBoxDay');
+    const boxMonth  = document.getElementById('slotBoxMonth');
+    const boxYear   = document.getElementById('slotBoxYear');
     const fill      = document.getElementById('decryptFill');
     const status    = document.getElementById('decryptStatus');
 
+    let dayLocked = false, monthLocked = false, yearLocked = false;
+
     const scramble = setInterval(() => {
-        slotDay.textContent   = String(Math.floor(Math.random() * 31) + 1).padStart(2, '0');
-        slotMonth.textContent = String(Math.floor(Math.random() * 12) + 1).padStart(2, '0');
-        slotYear.textContent  = String(Math.floor(Math.random() * 50) + 1980);
+        if (!dayLocked && slotDay)     slotDay.textContent   = String(Math.floor(Math.random() * 31) + 1).padStart(2, '0');
+        if (!monthLocked && slotMonth) slotMonth.textContent = String(Math.floor(Math.random() * 12) + 1).padStart(2, '0');
+        if (!yearLocked && slotYear)   slotYear.textContent  = String(Math.floor(Math.random() * 45) + 1985);
     }, 55);
+    introIntervals.push(scramble);
 
-    setTimeout(() => { fill.style.width = '100%'; }, 60);
+    scheduleIntro(() => { if (fill) fill.style.width = '100%'; }, 60);
 
-    // Lock on 27/08/2026
-    setTimeout(() => {
+    // Sequential lock: Day -> Month -> Year
+    scheduleIntro(() => {
+        dayLocked = true;
+        if (slotDay) { slotDay.textContent = '27'; slotDay.classList.add('locked'); }
+        boxDay?.classList.add('locked-box');
+    }, 1400);
+
+    scheduleIntro(() => {
+        monthLocked = true;
+        if (slotMonth) { slotMonth.textContent = '08'; slotMonth.classList.add('locked'); }
+        boxMonth?.classList.add('locked-box');
+    }, 2100);
+
+    scheduleIntro(() => {
+        yearLocked = true;
         clearInterval(scramble);
-        slotDay.textContent   = '27';
-        slotMonth.textContent = '08';
-        slotYear.textContent  = '2026';
-        slotDay.classList.add('locked');
-        slotMonth.classList.add('locked');
-        slotYear.classList.add('locked');
+        if (slotYear) { slotYear.textContent = '2026'; slotYear.classList.add('locked'); }
+        boxYear?.classList.add('locked-box');
 
-        status.textContent = '✦ أيوه... ده التاريخ ❤️';
-        status.classList.add('success');
-
+        if (status) {
+            status.textContent = '✦ أيوه... ده التاريخ ❤️';
+            status.classList.add('success');
+        }
         fireConfetti();
 
-        setTimeout(() => {
-            document.getElementById('dateDecryptionStage').classList.add('fade-out');
-            const gs = document.getElementById('giftStage');
-            gs.classList.add('active');
-            document.getElementById('sceneCounter').classList.add('visible');
-        }, 1400);
-    }, 3000);
+        scheduleIntro(() => {
+            showGiftStage();
+        }, 1250);
+    }, 2800);
 }
 
 /* ══════════════════════════════════════════════════════
    🎁 SCENE 02: 3D GIFT UNBOXING
 ══════════════════════════════════════════════════════ */
 let unboxed = false;
-document.getElementById('giftStage').addEventListener('click', (e) => {
-    if (e.target !== document.getElementById('giftCtaBtn')) trigger3DUnboxing(e);
-});
+const giftStageEl = document.getElementById('giftStage');
+if (giftStageEl) {
+    giftStageEl.addEventListener('click', (e) => trigger3DUnboxing(e));
+}
+
+function finishUnboxingTransition(e) {
+    if (giftBox) giftBox.visible = false;
+    if (cakeGroup) cakeGroup.visible = false;
+
+    document.body.classList.remove('intro-locked');
+    const sc = document.getElementById('scrollyContainer');
+    if (sc) {
+        sc.classList.add('mounted');
+        requestAnimationFrame(() => sc.classList.add('active'));
+    }
+    window.scrollTo(0, 0);
+    setSceneCounter(3);
+
+    typewriter('heroTypewriter', 'كل سنة وإنتِ أجمل يا تينا 💖', 50);
+    initScrollEngine();
+    initLetterReveal();
+    fireConfetti(e);
+
+    if (hasScrollTrigger) {
+        setTimeout(() => ScrollTrigger.refresh(), 350);
+        setTimeout(() => ScrollTrigger.refresh(), 900);
+    }
+}
 
 function trigger3DUnboxing(e) {
     if (unboxed) return;
     unboxed = true;
+    showGiftStage();
 
     startMusic();
+    document.getElementById('giftStage')?.classList.add('opened');
 
-    const gs = document.getElementById('giftStage');
-    gs.classList.add('opened');
-
-    // Cinematic GSAP timeline
-    const tl = gsap.timeline();
-    tl
-      .to(giftBox.rotation, { z: 0.12, repeat: 5, yoyo: true, duration: 0.07, ease: 'none' })
-      .to(insideLight, { intensity: 14, duration: 0.5 }, 0)
-      .to(lidGroup.position, { y: 18, x: -6, z: -3, duration: 1.0, ease: 'power3.out' }, 0.3)
-      .to(lidGroup.rotation, { x: -1.4, z: 0.9, duration: 1.0 }, 0.3)
-      .to(camera.position, { z: 30, y: 2.5, duration: 1.5, ease: 'power2.inOut' }, 0.5)
-      .to(giftBox.scale, { x: 0.001, y: 0.001, z: 0.001, duration: 0.9, ease: 'power3.in' }, 0.9)
-      .add(() => {
-          giftBox.visible = false;
-          cakeGroup.visible = true;
-
-          const sc = document.getElementById('scrollyContainer');
-          sc.classList.add('active');
-          document.getElementById('sceneCounter').textContent = '03 / 08';
-
-          typewriter('heroTypewriter', 'كل سنة وإنتِى اجمل يا تينا  💖', 50);
-          initScrollEngine();
-          initLetterReveal();
-          fireConfetti(e);
-
-          setTimeout(() => ScrollTrigger.refresh(), 400);
-          setTimeout(() => ScrollTrigger.refresh(), 900);
-      }, 1.3);
+    if (hasGSAP && hasTHREE && giftBox && lidGroup && insideLight && camera) {
+        const tl = gsap.timeline();
+        tl
+          .to(giftBox.rotation, { z: 0.12, repeat: 5, yoyo: true, duration: 0.07, ease: 'none' })
+          .to(insideLight, { intensity: 14, duration: 0.5 }, 0)
+          .to(lidGroup.position, { y: 18, x: -6, z: -3, duration: 1.0, ease: 'power3.out' }, 0.3)
+          .to(lidGroup.rotation, { x: -1.4, z: 0.9, duration: 1.0 }, 0.3)
+          .to(camera.position, { z: 30, y: 2.5, duration: 1.4, ease: 'power2.inOut' }, 0.45)
+          .to(giftBox.scale, { x: 0.001, y: 0.001, z: 0.001, duration: 0.85, ease: 'power3.in' }, 0.85)
+          .add(() => finishUnboxingTransition(e), 1.25);
+    } else {
+        setTimeout(() => finishUnboxingTransition(e), 250);
+    }
 }
 
 /* ══════════════════════════════════════════════════════
@@ -2604,531 +2789,735 @@ function typewriter(elId, text, speed = 45) {
 }
 
 /* ══════════════════════════════════════════════════════
-   📜 THREE.JS ENGINE
+   📜 THREE.JS ENGINE (Guarded & Visibility-Aware)
 ══════════════════════════════════════════════════════ */
-const canvas   = document.getElementById('three-canvas');
-const scene    = new THREE.Scene();
-const camera   = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 1000);
-const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
-
-renderer.setSize(innerWidth, innerHeight);
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.3;
-camera.position.set(0, 0, 14);
-
-// Lights
-scene.add(new THREE.AmbientLight(0xffe4e6, 1.0));
-const goldLight = new THREE.DirectionalLight(0xfde68a, 1.8);
-goldLight.position.set(10, 18, 14);
-scene.add(goldLight);
-const roseLight = new THREE.PointLight(0xfb7185, 4.0, 50);
-roseLight.position.set(12, 8, 10);
-scene.add(roseLight);
-const amberLight = new THREE.PointLight(0xf59e0b, 3.5, 50);
-amberLight.position.set(-12, -8, 10);
-scene.add(amberLight);
-const insideLight = new THREE.PointLight(0xfde047, 0, 30);
-insideLight.position.set(0, 0, 0);
-scene.add(insideLight);
-
-// Gift Box Materials
-const velvetMat = new THREE.MeshPhysicalMaterial({
-    color: 0x7b1a38, emissive: 0x360010,
-    roughness: 0.3, metalness: 0.1, clearcoat: 0.8
-});
-const ribbonMat = new THREE.MeshStandardMaterial({
-    color: 0xd4af37, metalness: 0.95, roughness: 0.15, emissive: 0x3d2200
-});
-
-// Box body
-const bodyGroup = new THREE.Group();
-bodyGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.2, 3.6, 4.2), velvetMat));
-bodyGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.24, 3.64, 0.72), ribbonMat));
-bodyGroup.add(new THREE.Mesh(new THREE.BoxGeometry(0.72, 3.64, 4.24), ribbonMat));
-
-// Lid group
-const lidGroup = new THREE.Group();
-lidGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.46, 0.82, 4.46), velvetMat));
-lidGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.5, 0.86, 0.72), ribbonMat));
-lidGroup.add(new THREE.Mesh(new THREE.BoxGeometry(0.72, 0.86, 4.5), ribbonMat));
-
-const bow1 = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.18, 16, 32), ribbonMat);
-bow1.position.set(0.4, 0.7, 0.4); bow1.rotation.set(Math.PI/3, Math.PI/4, 0);
-lidGroup.add(bow1);
-const bow2 = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.18, 16, 32), ribbonMat);
-bow2.position.set(-0.4, 0.7, -0.4); bow2.rotation.set(-Math.PI/3, -Math.PI/4, 0);
-lidGroup.add(bow2);
-const bowCenter = new THREE.Mesh(new THREE.SphereGeometry(0.36, 16, 16), ribbonMat);
-bowCenter.position.y = 0.6;
-lidGroup.add(bowCenter);
-
-lidGroup.position.y = 2.15;
-
-const giftBox = new THREE.Group();
-giftBox.add(bodyGroup);
-giftBox.add(lidGroup);
-scene.add(giftBox);
-
-// Birthday Cake
-const cakeMat   = new THREE.MeshStandardMaterial({ color: 0x7b1a38, roughness: 0.4 });
-const goldMat   = new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 0.88, roughness: 0.2 });
-const creamMat  = new THREE.MeshStandardMaterial({ color: 0xfaf7f2, roughness: 0.25 });
-
-const cakeGroup = new THREE.Group();
-cakeGroup.add(new THREE.Mesh(new THREE.CylinderGeometry(3.8, 3.8, 2.2, 36), cakeMat));
-const tier2 = new THREE.Mesh(new THREE.CylinderGeometry(2.8, 2.8, 1.8, 36), goldMat);
-tier2.position.y = 2.0; cakeGroup.add(tier2);
-const tier3 = new THREE.Mesh(new THREE.CylinderGeometry(1.8, 1.8, 1.4, 36), creamMat);
-tier3.position.y = 3.6; cakeGroup.add(tier3);
-
+let scene, camera, renderer, giftBox, lidGroup, insideLight, cakeGroup, particles;
 const candleFlames = [];
 const candleLights = [];
-for (let i = 0; i < 5; i++) {
-    const angle = (i / 5) * Math.PI * 2;
-    const candle = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 1.5, 12),
-        new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 0.9 }));
-    candle.position.set(Math.cos(angle)*1.1, 4.8, Math.sin(angle)*1.1);
-    cakeGroup.add(candle);
-    const flame = new THREE.Mesh(new THREE.SphereGeometry(0.18, 12, 12),
-        new THREE.MeshBasicMaterial({ color: 0xfbbf24 }));
-    flame.scale.set(1, 2.2, 1);
-    flame.position.set(Math.cos(angle)*1.1, 5.8, Math.sin(angle)*1.1);
-    cakeGroup.add(flame);
-    candleFlames.push(flame);
-    const fl = new THREE.PointLight(0xfbbf24, 1.2, 12);
-    fl.position.copy(flame.position);
-    cakeGroup.add(fl);
-    candleLights.push(fl);
-}
-cakeGroup.position.set(0, -8, -22);
-cakeGroup.visible = false;
-scene.add(cakeGroup);
+const candleState = { intensity: 1, lit: true };
 
-// Starlight Particles
-const pCount = 600;
-const pGeo = new THREE.BufferGeometry();
-const pPos = new Float32Array(pCount * 3);
-for (let i = 0; i < pCount; i++) {
-    pPos[i*3]   = (Math.random() - 0.5) * 90;
-    pPos[i*3+1] = (Math.random() - 0.5) * 70;
-    pPos[i*3+2] = (Math.random() - 0.5) * 50 - 10;
-}
-pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
-const particles = new THREE.Points(pGeo, new THREE.PointsMaterial({
-    size: 0.2, color: 0xd4af37, transparent: true, opacity: 0.8, blending: THREE.AdditiveBlending
-}));
-scene.add(particles);
+if (hasTHREE) {
+    const canvas = document.getElementById('three-canvas');
+    scene    = new THREE.Scene();
+    camera   = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 1000);
+    renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
 
-// Mouse-driven box rotation
-window.addEventListener('mousemove', e => {
-    if (!unboxed) {
-        const nx = (e.clientX / innerWidth - 0.5) * 2;
-        const ny = (e.clientY / innerHeight - 0.5) * 2;
-        giftBox.rotation.y = nx * 0.38;
-        giftBox.rotation.x = ny * 0.28;
-    }
-});
-
-const clock = new THREE.Clock();
-(function render3D() {
-    requestAnimationFrame(render3D);
-    const t = clock.getElapsedTime();
-
-    if (!unboxed) {
-        giftBox.position.y = Math.sin(t * 1.8) * 0.28;
-        giftBox.rotation.y += 0.003;
-    } else if (cakeGroup.visible) {
-        cakeGroup.rotation.y = Math.sin(t * 0.22) * 0.14;
-        candleFlames.forEach((f, i) => { f.scale.y = 2.2 + Math.sin(t * 11 + i) * 0.38; });
-    }
-
-    const pp = particles.geometry.attributes.position.array;
-    for (let i = 0; i < pCount; i++) {
-        pp[i*3+1] += 0.028;
-        if (pp[i*3+1] > 35) pp[i*3+1] = -35;
-    }
-    particles.geometry.attributes.position.needsUpdate = true;
-
-    renderer.render(scene, camera);
-})();
-
-window.addEventListener('resize', () => {
-    camera.aspect = innerWidth / innerHeight;
-    camera.updateProjectionMatrix();
     renderer.setSize(innerWidth, innerHeight);
-    ScrollTrigger.refresh();
-});
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.3;
+    camera.position.set(0, 0, innerWidth < 600 ? 17 : 14);
+
+    // Lights
+    scene.add(new THREE.AmbientLight(0xffe4e6, 1.0));
+    const goldLight = new THREE.DirectionalLight(0xfde68a, 1.8);
+    goldLight.position.set(10, 18, 14);
+    scene.add(goldLight);
+    const roseLight = new THREE.PointLight(0xfb7185, 4.0, 50);
+    roseLight.position.set(12, 8, 10);
+    scene.add(roseLight);
+    const amberLight = new THREE.PointLight(0xf59e0b, 3.5, 50);
+    amberLight.position.set(-12, -8, 10);
+    scene.add(amberLight);
+    insideLight = new THREE.PointLight(0xfde047, 0, 30);
+    insideLight.position.set(0, 0, 0);
+    scene.add(insideLight);
+
+    // Gift Box Materials
+    const velvetMat = new THREE.MeshPhysicalMaterial({
+        color: 0x7b1a38, emissive: 0x360010,
+        roughness: 0.3, metalness: 0.1, clearcoat: 0.8
+    });
+    const ribbonMat = new THREE.MeshStandardMaterial({
+        color: 0xd4af37, metalness: 0.95, roughness: 0.15, emissive: 0x3d2200
+    });
+
+    const bodyGroup = new THREE.Group();
+    bodyGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.2, 3.6, 4.2), velvetMat));
+    bodyGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.24, 3.64, 0.72), ribbonMat));
+    bodyGroup.add(new THREE.Mesh(new THREE.BoxGeometry(0.72, 3.64, 4.24), ribbonMat));
+
+    lidGroup = new THREE.Group();
+    lidGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.46, 0.82, 4.46), velvetMat));
+    lidGroup.add(new THREE.Mesh(new THREE.BoxGeometry(4.5, 0.86, 0.72), ribbonMat));
+    lidGroup.add(new THREE.Mesh(new THREE.BoxGeometry(0.72, 0.86, 4.5), ribbonMat));
+
+    const bow1 = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.18, 16, 32), ribbonMat);
+    bow1.position.set(0.4, 0.7, 0.4); bow1.rotation.set(Math.PI/3, Math.PI/4, 0);
+    lidGroup.add(bow1);
+    const bow2 = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.18, 16, 32), ribbonMat);
+    bow2.position.set(-0.4, 0.7, -0.4); bow2.rotation.set(-Math.PI/3, -Math.PI/4, 0);
+    lidGroup.add(bow2);
+    const bowCenter = new THREE.Mesh(new THREE.SphereGeometry(0.36, 16, 16), ribbonMat);
+    bowCenter.position.y = 0.6;
+    lidGroup.add(bowCenter);
+
+    lidGroup.position.y = 2.15;
+
+    giftBox = new THREE.Group();
+    giftBox.add(bodyGroup);
+    giftBox.add(lidGroup);
+    scene.add(giftBox);
+
+    // Birthday Cake
+    const cakeMat  = new THREE.MeshStandardMaterial({ color: 0x7b1a38, roughness: 0.4 });
+    const goldMat  = new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 0.88, roughness: 0.2 });
+    const creamMat = new THREE.MeshStandardMaterial({ color: 0xfaf7f2, roughness: 0.25 });
+
+    cakeGroup = new THREE.Group();
+    cakeGroup.add(new THREE.Mesh(new THREE.CylinderGeometry(3.8, 3.8, 2.2, 36), cakeMat));
+    const tier2 = new THREE.Mesh(new THREE.CylinderGeometry(2.8, 2.8, 1.8, 36), goldMat);
+    tier2.position.y = 2.0; cakeGroup.add(tier2);
+    const tier3 = new THREE.Mesh(new THREE.CylinderGeometry(1.8, 1.8, 1.4, 36), creamMat);
+    tier3.position.y = 3.6; cakeGroup.add(tier3);
+
+    for (let i = 0; i < 5; i++) {
+        const angle = (i / 5) * Math.PI * 2;
+        const candle = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.12, 0.12, 1.5, 12),
+            new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 0.9 })
+        );
+        candle.position.set(Math.cos(angle) * 1.1, 4.8, Math.sin(angle) * 1.1);
+        cakeGroup.add(candle);
+
+        const flame = new THREE.Mesh(
+            new THREE.SphereGeometry(0.18, 12, 12),
+            new THREE.MeshBasicMaterial({ color: 0xfbbf24 })
+        );
+        flame.scale.set(1, 2.2, 1);
+        flame.position.set(Math.cos(angle) * 1.1, 5.8, Math.sin(angle) * 1.1);
+        cakeGroup.add(flame);
+        candleFlames.push(flame);
+
+        const fl = new THREE.PointLight(0xfbbf24, 1.2, 12);
+        fl.position.copy(flame.position);
+        cakeGroup.add(fl);
+        candleLights.push(fl);
+    }
+    cakeGroup.position.set(0, -10, -10);
+    cakeGroup.visible = false;
+    scene.add(cakeGroup);
+
+    // Soft Glowing Bokeh Starlight Particles
+    function createBokehTexture() {
+        const c = document.createElement('canvas');
+        c.width = 64; c.height = 64;
+        const ctx = c.getContext('2d');
+        const g = ctx.createRadialGradient(32, 32, 0, 32, 32, 32);
+        g.addColorStop(0, 'rgba(255,255,255,1)');
+        g.addColorStop(0.32, 'rgba(255,240,210,0.65)');
+        g.addColorStop(0.7, 'rgba(212,175,55,0.16)');
+        g.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, 64, 64);
+        const tex = new THREE.CanvasTexture(c);
+        return tex;
+    }
+
+    const pCount = 460;
+    const pGeo = new THREE.BufferGeometry();
+    const pPos = new Float32Array(pCount * 3);
+    const pCol = new Float32Array(pCount * 3);
+    const palette = [
+        new THREE.Color(0xf0c060),
+        new THREE.Color(0xf7a8b8),
+        new THREE.Color(0xfde68a),
+        new THREE.Color(0xd4af37)
+    ];
+    for (let i = 0; i < pCount; i++) {
+        pPos[i * 3]     = (Math.random() - 0.5) * 90;
+        pPos[i * 3 + 1] = (Math.random() - 0.5) * 70;
+        pPos[i * 3 + 2] = (Math.random() - 0.5) * 50 - 10;
+        const col = palette[i % palette.length];
+        pCol[i * 3]     = col.r;
+        pCol[i * 3 + 1] = col.g;
+        pCol[i * 3 + 2] = col.b;
+    }
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+    pGeo.setAttribute('color', new THREE.BufferAttribute(pCol, 3));
+    particles = new THREE.Points(pGeo, new THREE.PointsMaterial({
+        size: 0.65,
+        map: createBokehTexture(),
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.85,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending
+    }));
+    scene.add(particles);
+
+    // Smooth mouse-driven box rotation (no conflict with auto-spin)
+    let mouseTargetX = 0;
+    let mouseTargetY = 0;
+    let autoSpinY = 0;
+
+    window.addEventListener('mousemove', (e) => {
+        if (!unboxed) {
+            mouseTargetY = (e.clientX / innerWidth - 0.5) * 0.7;
+            mouseTargetX = (e.clientY / innerHeight - 0.5) * 0.45;
+        }
+    });
+
+    const clock = new THREE.Clock();
+    let rafId = null;
+
+    function render3D() {
+        if (document.hidden) {
+            rafId = null;
+            return;
+        }
+        rafId = requestAnimationFrame(render3D);
+        const t = clock.getElapsedTime();
+
+        if (!unboxed) {
+            autoSpinY += 0.004;
+            giftBox.position.y = Math.sin(t * 1.8) * 0.28;
+            giftBox.rotation.y += ((autoSpinY + mouseTargetY) - giftBox.rotation.y) * 0.08;
+            giftBox.rotation.x += (mouseTargetX - giftBox.rotation.x) * 0.08;
+        } else if (cakeGroup.visible) {
+            cakeGroup.rotation.y = Math.sin(t * 0.25) * 0.18;
+            const s = candleState.intensity;
+            candleFlames.forEach((f, i) => {
+                f.visible = s > 0.01;
+                if (f.visible) {
+                    f.scale.set(s, (2.2 + Math.sin(t * 11 + i) * 0.38) * s, s);
+                }
+            });
+            candleLights.forEach((l) => {
+                l.intensity = 1.2 * s;
+            });
+        }
+
+        const pp = particles.geometry.attributes.position.array;
+        for (let i = 0; i < pCount; i++) {
+            pp[i * 3 + 1] += 0.024;
+            if (pp[i * 3 + 1] > 35) pp[i * 3 + 1] = -35;
+        }
+        particles.geometry.attributes.position.needsUpdate = true;
+
+        renderer.render(scene, camera);
+    }
+
+    render3D();
+
+    document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && !rafId) {
+            clock.getDelta();
+            render3D();
+        }
+    });
+
+    window.addEventListener('resize', () => {
+        camera.aspect = innerWidth / innerHeight;
+        if (!unboxed) camera.position.z = innerWidth < 600 ? 17 : 14;
+        camera.updateProjectionMatrix();
+        renderer.setSize(innerWidth, innerHeight);
+        if (hasScrollTrigger) ScrollTrigger.refresh();
+    });
+}
 
 /* ══════════════════════════════════════════════════════
-   🎞️ SCROLL ENGINE (Photo Scenes + Reel + Cake + Nav)
+   🎞️ SCROLL ENGINE (Photo Scenes + Reel + Cake + Counter)
 ══════════════════════════════════════════════════════ */
 function scrollToScene(idx) {
     const el = document.getElementById(`photoScene${idx}`);
-    if (el) {
-        el.scrollIntoView({ behavior: 'smooth' });
-    }
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
 }
 
-function initScrollEngine() {
+document.querySelectorAll('.photo-progress-nav .prog-dot').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        const idx = parseInt(btn.dataset.scene, 10);
+        if (!Number.isNaN(idx)) scrollToScene(idx);
+    });
+});
 
-    // — Photo Progress Nav visibility
+document.querySelectorAll('.photo-frame, .ps-open-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        const idx = parseInt(btn.dataset.photoIndex, 10);
+        if (!Number.isNaN(idx)) openLightbox(idx, btn);
+    });
+});
+
+function initScrollEngine() {
+    if (!hasGSAP || !hasScrollTrigger) return;
+
+    // Photo Progress Nav visibility
     ScrollTrigger.create({
         trigger: '#scenePhotoJourney',
-        start: 'top 40%',
-        end: 'bottom 40%',
-        onEnter: () => document.getElementById('photoProgressNav')?.classList.add('visible'),
-        onLeave: () => document.getElementById('photoProgressNav')?.classList.remove('visible'),
+        start: 'top 45%',
+        end: 'bottom 45%',
+        onEnter:     () => document.getElementById('photoProgressNav')?.classList.add('visible'),
+        onLeave:     () => document.getElementById('photoProgressNav')?.classList.remove('visible'),
         onEnterBack: () => document.getElementById('photoProgressNav')?.classList.add('visible'),
         onLeaveBack: () => document.getElementById('photoProgressNav')?.classList.remove('visible')
     });
 
-    // — Photo Scenes: Parallax + Scale + Opacity + Progress Dot Updates
-    const photoMotions = [
-        { from: { opacity: 0, x: 80, scale: 0.95 },   to: { opacity: 1, x: 0, scale: 1 } },
-        { from: { opacity: 0, y: 80, scale: 0.95 },   to: { opacity: 1, y: 0, scale: 1 } },
-        { from: { opacity: 0, filter: 'blur(16px)', scale: 1.1 }, to: { opacity: 1, filter: 'blur(0px)', scale: 1 } },
-        { from: { opacity: 0, x: -80, scale: 0.95 },  to: { opacity: 1, x: 0, scale: 1 } },
-        { from: { opacity: 0, y: -60, scale: 0.95 },  to: { opacity: 1, y: 0, scale: 1 } },
-        { from: { opacity: 0, scale: 0.85 },          to: { opacity: 1, scale: 1 } }
-    ];
-
     const dots = document.querySelectorAll('.photo-progress-nav .prog-dot');
 
     for (let i = 0; i < 6; i++) {
-        const bg = document.querySelector(`#photoScene${i} .photo-bg`);
+        const frame = document.querySelector(`#photoScene${i} .photo-frame`);
         const panel = document.querySelector(`#photoScene${i} .photo-panel`);
         const numBg = document.querySelector(`#photoScene${i} .scene-number-bg`);
-        const m = photoMotions[i];
 
-        if (bg) {
-            // Smooth Ken Burns Parallax
-            gsap.fromTo(bg, { scale: 1.15, y: -20 }, {
-                scale: 1.0,
-                y: 20,
-                ease: 'none',
+        if (frame) {
+            gsap.fromTo(frame, { y: 24, scale: 0.97 }, {
+                y: 0, scale: 1,
+                duration: 0.65, ease: 'power3.out',
+                clearProps: 'transform',
                 scrollTrigger: {
                     trigger: `#photoScene${i}`,
-                    start: 'top bottom',
-                    end: 'bottom top',
-                    scrub: 1.2
+                    start: 'top 85%',
+                    once: true
                 }
             });
         }
-
-        if (numBg) {
-            gsap.fromTo(numBg, { opacity: 0, y: 40 }, {
-                opacity: 0.05, y: 0,
-                scrollTrigger: {
-                    trigger: `#photoScene${i}`,
-                    start: 'top 70%',
-                    toggleActions: 'play none none reverse'
-                }
-            });
-        }
-
         if (panel) {
-            gsap.fromTo(panel, m.from, {
-                ...m.to,
-                duration: 1.2,
-                ease: 'power3.out',
+            gsap.fromTo(panel, { y: 22 }, {
+                y: 0,
+                duration: 0.65, ease: 'power3.out',
+                clearProps: 'transform',
                 scrollTrigger: {
                     trigger: `#photoScene${i}`,
-                    start: 'top 65%',
+                    start: 'top 85%',
+                    once: true
+                }
+            });
+        }
+        if (numBg) {
+            gsap.fromTo(numBg, { opacity: 0, y: 30 }, {
+                opacity: 0.055, y: 0,
+                scrollTrigger: {
+                    trigger: `#photoScene${i}`,
+                    start: 'top 72%',
                     toggleActions: 'play none none reverse'
                 }
             });
         }
 
-        // Active Dot update
         ScrollTrigger.create({
             trigger: `#photoScene${i}`,
-            start: 'top 50%',
-            end: 'bottom 50%',
-            onToggle: self => {
+            start: 'top 55%',
+            end: 'bottom 55%',
+            onToggle: (self) => {
                 if (self.isActive && dots[i]) {
-                    dots.forEach(d => d.classList.remove('active'));
+                    dots.forEach((d) => d.classList.remove('active'));
                     dots[i].classList.add('active');
                 }
             }
         });
     }
 
-    // — Horizontal Photo Reel (Film Strip)
+    // Horizontal Photo Reel (Desktop pinned scrub; Mobile native touch snap)
     const track = document.getElementById('reelTrack');
+    const progFill = document.getElementById('reelProgressFill');
     if (track) {
-        const getScrollAmt = () => -(track.scrollWidth - innerWidth + 120);
-
-        gsap.to(track, {
-            x: getScrollAmt,
-            ease: 'none',
-            scrollTrigger: {
-                trigger: '#photoReelSection',
-                start: 'top 12%',
-                end: () => '+=' + (track.scrollWidth - innerWidth + 600),
-                pin: true,
-                scrub: 1.2,
-                invalidateOnRefresh: true
-            }
-        });
-
-        gsap.from('.reel-card', {
-            scrollTrigger: {
-                trigger: '#photoReelSection',
-                start: 'top 70%',
-                toggleActions: 'play none none reverse'
-            },
-            scale: 0.88,
-            y: 60,
-            opacity: 0,
-            stagger: 0.08,
-            duration: 1.0,
-            ease: 'power3.out'
+        const mm = gsap.matchMedia();
+        mm.add('(min-width: 769px)', () => {
+            const getScrollDistance = () => Math.max(0, track.scrollWidth - window.innerWidth + 80);
+            gsap.to(track, {
+                x: () => -getScrollDistance(),
+                ease: 'none',
+                scrollTrigger: {
+                    trigger: '#photoReelSection',
+                    start: 'top top',
+                    end: () => '+=' + Math.max(getScrollDistance(), 350),
+                    pin: true,
+                    scrub: 1.1,
+                    invalidateOnRefresh: true,
+                    onUpdate: (self) => {
+                        if (progFill) progFill.style.width = `${Math.round(self.progress * 100)}%`;
+                    }
+                }
+            });
         });
     }
 
-    // — Chronometer entrance
+    // Chronometer subtle entrance (never hides opacity)
     gsap.from('.chrono-tile', {
         scrollTrigger: {
             trigger: '#sceneChrono',
-            start: 'top 65%',
-            toggleActions: 'play none none reverse'
+            start: 'top 82%',
+            once: true
         },
-        y: 50, opacity: 0, scale: 0.9,
-        stagger: 0.12, duration: 0.9, ease: 'power3.out'
-    });
-    gsap.from('.chrono-headline, .chrono-sub', {
-        scrollTrigger: {
-            trigger: '#sceneChrono',
-            start: 'top 70%',
-            toggleActions: 'play none none reverse'
-        },
-        y: 30, opacity: 0, stagger: 0.15, duration: 0.8, ease: 'power3.out'
+        y: 24,
+        stagger: 0.08,
+        duration: 0.65,
+        ease: 'power2.out',
+        clearProps: 'transform'
     });
 
-    // — Cake entrance with scroll
-    gsap.to(cakeGroup.position, {
-        scrollTrigger: {
+    // Cake visibility & upper-stage framing strictly scoped to #sceneCake
+    if (hasTHREE && cakeGroup) {
+        ScrollTrigger.create({
             trigger: '#sceneCake',
-            start: 'top 70%',
-            end: 'center center',
-            scrub: 1.5
-        },
-        y: 0, z: 0, ease: 'power2.out'
-    });
+            start: 'top 85%',
+            end: 'bottom top',
+            onEnter:     () => { cakeGroup.visible = true; },
+            onEnterBack: () => { cakeGroup.visible = true; },
+            onLeaveBack: () => { cakeGroup.visible = false; }
+        });
 
-    // — Scene counter updates
+        gsap.fromTo(cakeGroup.position,
+            { x: 0, y: -3, z: -4 },
+            {
+                x: 0,
+                y: () => (innerWidth < 600 ? 6.6 : 6.4),
+                z: () => (innerWidth < 600 ? 4 : 8),
+                ease: 'power2.out',
+                scrollTrigger: {
+                    trigger: '#sceneCake',
+                    start: 'top 85%',
+                    end: 'top 35%',
+                    scrub: 0.3,
+                    invalidateOnRefresh: true
+                }
+            }
+        );
+    }
+
+    // Bidirectional Scene Counter across all 8 scenes
     const sections = [
-        { el: '#sceneHero',         label: '03 / 08' },
-        { el: '#scenePhotoJourney', label: '04 / 08' },
-        { el: '#sceneChrono',       label: '05 / 08' },
-        { el: '#sceneLetter',       label: '06 / 08' },
-        { el: '#sceneCake',         label: '07 / 08' }
+        { el: '#sceneHero',         num: 3 },
+        { el: '#scenePhotoJourney', num: 4 },
+        { el: '#photoReelSection',  num: 5 },
+        { el: '#sceneChrono',       num: 6 },
+        { el: '#sceneLetter',       num: 7 },
+        { el: '#sceneCake',         num: 8 }
     ];
-    sections.forEach(({ el, label }) => {
+    sections.forEach(({ el, num }) => {
         ScrollTrigger.create({
             trigger: el,
-            start: 'top 50%',
-            onEnter: () => { document.getElementById('sceneCounter').textContent = label; }
+            start: 'top 55%',
+            end: 'bottom 55%',
+            onEnter:     () => setSceneCounter(num),
+            onEnterBack: () => setSceneCounter(num)
         });
     });
 }
 
 /* ══════════════════════════════════════════════════════
-   📜 LETTER REVEAL (Cinematic Line by Line)
+   📜 LETTER REVEAL (One-Shot Line by Line)
 ══════════════════════════════════════════════════════ */
+let letterRevealed = false;
+
 function initLetterReveal() {
-    ScrollTrigger.create({
-        trigger: '#sceneLetter',
-        start: 'top 55%',
-        onEnter: () => revealLetter()
-    });
+    if (hasGSAP && hasScrollTrigger) {
+        ScrollTrigger.create({
+            trigger: '#sceneLetter',
+            start: 'top 60%',
+            once: true,
+            onEnter: () => revealLetter()
+        });
+    } else {
+        revealLetter();
+    }
 }
+
 function revealLetter() {
+    if (letterRevealed) return;
+    letterRevealed = true;
     const lines = document.querySelectorAll('#letterLines .letter-line');
     lines.forEach((line) => {
-        const delay = parseInt(line.dataset.delay) || 0;
+        const delay = parseInt(line.dataset.delay, 10) || 0;
         setTimeout(() => line.classList.add('revealed'), delay);
     });
     setTimeout(() => {
-        document.getElementById('letterSig').classList.add('revealed');
-    }, 6400);
+        document.getElementById('letterSig')?.classList.add('revealed');
+    }, 3400);
 }
 
 /* ══════════════════════════════════════════════════════
-   🎂 CHRONOMETER (Live Rolling)
+   🎂 CHRONOMETER (Exact Calendar & Live Rolling)
 ══════════════════════════════════════════════════════ */
 const birthDate = CONFIG.birthDate;
+
 function updateChrono() {
-    const now   = new Date();
-    const diff  = now - birthDate;
+    const now  = new Date();
+    const diff = now - birthDate;
     if (diff < 0) return;
+
     const totalSecs  = Math.floor(diff / 1000);
     const totalMins  = Math.floor(totalSecs / 60);
     const totalHours = Math.floor(totalMins / 60);
     const totalDays  = Math.floor(totalHours / 24);
-    const totalMonths = (now.getFullYear() - birthDate.getFullYear()) * 12 + (now.getMonth() - birthDate.getMonth());
-    const fmt = n => n.toLocaleString('en-US');
-    const setEl = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-    setEl('liveYears',   fmt(CONFIG.celebrationYear));
+
+    let totalMonths = (now.getFullYear() - birthDate.getFullYear()) * 12 + (now.getMonth() - birthDate.getMonth());
+    if (now.getDate() < birthDate.getDate()) totalMonths--;
+    totalMonths = Math.max(0, totalMonths);
+
+    const exactYears = Math.floor(totalMonths / 12);
+    const remMonths  = totalMonths % 12;
+
+    const lastMonthAnniv = new Date(now.getFullYear(), now.getMonth(), birthDate.getDate());
+    if (now.getDate() < birthDate.getDate()) {
+        lastMonthAnniv.setMonth(lastMonthAnniv.getMonth() - 1);
+    }
+    const remDays = Math.max(0, Math.floor((now - lastMonthAnniv) / 86400000));
+
+    const fmt = (n) => n.toLocaleString('en-US');
+    const setEl = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+    };
+
+    setEl('liveYears',   fmt(exactYears));
     setEl('liveMonths',  fmt(totalMonths));
     setEl('liveDays',    fmt(totalDays));
     setEl('liveHours',   fmt(totalHours));
     setEl('liveMinutes', fmt(totalMins));
     setEl('liveSeconds', fmt(totalSecs));
+
+    const bd = document.getElementById('chronoBreakdown');
+    if (bd) {
+        bd.textContent = `${exactYears} سنة • ${remMonths} شهر • ${remDays} يوم من التألق ✨`;
+    }
 }
 setInterval(updateChrono, 1000);
 updateChrono();
 
 /* ══════════════════════════════════════════════════════
-   🕯️ BLOW CANDLES
+   🕯️ BLOW CANDLES (Synced with render3D candleState)
 ══════════════════════════════════════════════════════ */
-function blowCandles(e) {
-    const btn = document.getElementById('blowBtn');
-    btn.innerHTML = '<span>🎉</span><span>ربنا يحقق كل أمانيكي ❤️</span>';
-    btn.disabled = true;
+let relightTimeout = null;
 
-    candleFlames.forEach(f => gsap.to(f.scale, { x: 0, y: 0, z: 0, duration: 0.5, ease: 'power2.in' }));
-    candleLights.forEach(l => gsap.to(l, { intensity: 0, duration: 0.5 }));
+function blowCandles(e) {
+    if (!candleState.lit) return;
+    candleState.lit = false;
+
+    const btn = document.getElementById('blowBtn');
+    if (btn) {
+        btn.innerHTML = '<span>🎉</span><span>ربنا يحقق كل أمانيكي ❤️</span>';
+        btn.disabled = true;
+    }
+
+    if (hasGSAP) {
+        gsap.killTweensOf(candleState);
+        gsap.to(candleState, { intensity: 0, duration: 0.55, ease: 'power2.in' });
+    } else {
+        candleState.intensity = 0;
+    }
 
     fireConfetti(e);
 
     setTimeout(() => {
-        document.getElementById('finalText').classList.add('revealed');
+        document.getElementById('finalText')?.classList.add('revealed');
         fireConfetti();
-    }, 800);
+    }, 750);
 
-    // Relight after 8 seconds
-    setTimeout(() => {
-        candleFlames.forEach(f => gsap.to(f.scale, { x: 1, y: 2.2, z: 1, duration: 0.7 }));
-        candleLights.forEach(l => gsap.to(l, { intensity: 1.2, duration: 0.7 }));
-        btn.innerHTML = '<span>🎂</span><span>اطفي تاني 😄</span>';
-        btn.disabled = false;
+    if (relightTimeout) clearTimeout(relightTimeout);
+    relightTimeout = setTimeout(() => {
+        candleState.lit = true;
+        if (hasGSAP) {
+            gsap.to(candleState, { intensity: 1, duration: 0.7, ease: 'power2.out' });
+        } else {
+            candleState.intensity = 1;
+        }
+        if (btn) {
+            btn.innerHTML = '<span>🎂</span><span>اطفي تاني 😄</span>';
+            btn.disabled = false;
+        }
     }, 8000);
 }
+
+document.getElementById('blowBtn')?.addEventListener('click', blowCandles);
+document.getElementById('replayBtn')?.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
 
 /* ══════════════════════════════════════════════════════
    🔒 WAX SEAL
 ══════════════════════════════════════════════════════ */
 function breakSeal(e) {
-    fireConfetti(e);
-    const seal = document.querySelector('.wax-seal');
-    if (seal) gsap.to(seal, { scale: 1.4, rotation: 360, duration: 0.5, yoyo: true, repeat: 1, ease: 'back.out(2)' });
-    spawnPraise(e.clientX, e.clientY);
+    const seal = document.getElementById('waxSealBtn');
+    const rect = seal ? seal.getBoundingClientRect() : null;
+    const x = (e && e.clientX) ? e.clientX : (rect ? rect.left + rect.width / 2 : innerWidth / 2);
+    const y = (e && e.clientY) ? e.clientY : (rect ? rect.top + rect.height / 2 : innerHeight / 2);
+
+    revealLetter();
+    fireConfetti({ clientX: x, clientY: y });
+    if (hasGSAP && seal) {
+        gsap.to(seal, { scale: 1.35, rotation: 360, duration: 0.5, yoyo: true, repeat: 1, ease: 'back.out(2)' });
+    }
+    spawnPraise(x, y);
 }
+document.getElementById('waxSealBtn')?.addEventListener('click', breakSeal);
 
 /* ══════════════════════════════════════════════════════
-   🎵 AUDIO ENGINE
+   🎵 AUDIO ENGINE (Single Source of Truth)
 ══════════════════════════════════════════════════════ */
 const audio = document.getElementById('bgAudio');
+const audioDock = document.getElementById('audioDock');
 let audioPlaying = false;
+
+function updateAudioUI(playing) {
+    audioPlaying = playing;
+    const icon  = document.getElementById('audioBtnIcon');
+    const label = document.getElementById('audioLabel');
+    if (icon)  icon.textContent  = playing ? '🔊' : '🎵';
+    if (label) label.textContent = playing ? 'شغال 🎶' : 'الموسيقى';
+    if (audioDock) audioDock.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    document.querySelectorAll('.eq-bar').forEach((b) => {
+        b.classList.toggle('playing', playing);
+    });
+}
+
+if (audio) {
+    audio.addEventListener('play',  () => updateAudioUI(true));
+    audio.addEventListener('pause', () => updateAudioUI(false));
+    audio.addEventListener('ended', () => updateAudioUI(false));
+}
 
 function startMusic() {
     if (!audio) return;
     audio.volume = 0.8;
-    audio.play().then(() => {
-        audioPlaying = true;
-        updateAudioUI(true);
-    }).catch(err => {
-        console.warn('Autoplay deferred:', err);
-    });
+    audio.play().catch(() => updateAudioUI(false));
 }
 
 function toggleMusic() {
     if (!audio) return;
     if (audio.paused) {
-        audio.play().then(() => { audioPlaying = true; updateAudioUI(true); }).catch(console.warn);
+        audio.volume = 0.8;
+        audio.play().catch(() => updateAudioUI(false));
     } else {
         audio.pause();
-        audioPlaying = false;
-        updateAudioUI(false);
     }
 }
 
-function updateAudioUI(playing) {
-    document.getElementById('audioBtnIcon').textContent = playing ? '🔊' : '🎵';
-    document.getElementById('audioLabel').textContent   = playing ? 'شغال 🎶' : 'الموسيقى';
-    document.querySelectorAll('.eq-bar').forEach(b => {
-        if (playing) b.classList.add('playing'); else b.classList.remove('playing');
-    });
-}
+audioDock?.addEventListener('click', toggleMusic);
+
+document.addEventListener('visibilitychange', () => {
+    if (document.hidden && audio && !audio.paused) {
+        audio.pause();
+    }
+});
 
 /* ══════════════════════════════════════════════════════
-   🖼️ LIGHTBOX
+   🖼️ LIGHTBOX (Uncropped, RTL Arrows, Swipe, Focus Safe)
 ══════════════════════════════════════════════════════ */
 let lbIndex = 0;
-function openLightbox(idx) {
+let lastFocusedEl = null;
+
+function openLightbox(idx, triggerEl) {
+    if (triggerEl) lastFocusedEl = triggerEl;
+    else if (document.activeElement instanceof HTMLElement) lastFocusedEl = document.activeElement;
+
     lbIndex = ((idx % PHOTOS.length) + PHOTOS.length) % PHOTOS.length;
     const p = PHOTOS[lbIndex];
-    document.getElementById('lbImg').src         = p.src;
-    document.getElementById('lbTitle').textContent = p.title;
-    document.getElementById('lbDesc').textContent  = p.desc;
-    document.getElementById('lightbox').classList.add('active');
-    document.body.style.overflow = 'hidden';
+
+    const lbImg     = document.getElementById('lbImg');
+    const lbTitle   = document.getElementById('lbTitle');
+    const lbDesc    = document.getElementById('lbDesc');
+    const lbCounter = document.getElementById('lbCounter');
+    const lb        = document.getElementById('lightbox');
+
+    if (lbImg) { lbImg.src = p.src; lbImg.alt = p.title; }
+    if (lbTitle)   lbTitle.textContent   = p.title;
+    if (lbDesc)    lbDesc.textContent    = p.desc;
+    if (lbCounter) lbCounter.textContent = `${lbIndex + 1} / ${PHOTOS.length}`;
+
+    if (lb) {
+        lb.classList.add('active');
+        lb.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('lbCloseX')?.focus();
+    }
 }
+
 function closeLightbox() {
-    document.getElementById('lightbox').classList.remove('active');
+    const lb = document.getElementById('lightbox');
+    if (lb) {
+        lb.classList.remove('active');
+        lb.setAttribute('aria-hidden', 'true');
+    }
     document.body.style.overflow = '';
+    if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+        lastFocusedEl.focus();
+        lastFocusedEl = null;
+    }
 }
+
 function lbNav(dir) {
     openLightbox(lbIndex + dir);
 }
 
-window.addEventListener('keydown', e => {
+document.getElementById('lightbox')?.addEventListener('click', (e) => {
+    if (e.target.id === 'lightbox') closeLightbox();
+});
+document.getElementById('lbCloseX')?.addEventListener('click', closeLightbox);
+document.getElementById('lbCloseBtn')?.addEventListener('click', closeLightbox);
+document.getElementById('lbPrevBtn')?.addEventListener('click', () => lbNav(-1));
+document.getElementById('lbNextBtn')?.addEventListener('click', () => lbNav(1));
+
+window.addEventListener('keydown', (e) => {
     const lb = document.getElementById('lightbox');
-    if (!lb.classList.contains('active')) return;
-    if (e.key === 'Escape')      closeLightbox();
-    if (e.key === 'ArrowLeft')   lbNav(-1);
-    if (e.key === 'ArrowRight')  lbNav(1);
+    if (!lb || !lb.classList.contains('active')) return;
+    if (e.key === 'Escape')     closeLightbox();
+    if (e.key === 'ArrowRight') lbNav(-1);
+    if (e.key === 'ArrowLeft')  lbNav(1);
 });
 
+// Touch swipe support inside lightbox
+(function initLightboxSwipe() {
+    const media = document.getElementById('lightboxWrap');
+    if (!media) return;
+    let touchStartX = 0;
+    media.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    media.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 45) {
+            lbNav(dx > 0 ? -1 : 1);
+        }
+    }, { passive: true });
+})();
+
 /* ══════════════════════════════════════════════════════
-   💫 PRAISE TOASTS
+   💫 PRAISE TOASTS (Single Clean Binding)
 ══════════════════════════════════════════════════════ */
 function spawnPraise(x, y) {
     const el = document.createElement('div');
     el.className = 'praise-toast';
     el.textContent = PRAISES[Math.floor(Math.random() * PRAISES.length)];
-    el.style.left = (x || innerWidth/2) + 'px';
-    el.style.top  = (y || innerHeight/2) + 'px';
+    const safeX = Math.min(innerWidth - 90, Math.max(90, x || innerWidth / 2));
+    const safeY = Math.min(innerHeight - 60, Math.max(70, y || innerHeight / 2));
+    el.style.left = safeX + 'px';
+    el.style.top  = safeY + 'px';
     document.body.appendChild(el);
-    setTimeout(() => el.remove(), 1500);
+    setTimeout(() => el.remove(), 1450);
 }
 
-// Attach praise to chrono tiles
-document.querySelectorAll('.chrono-tile').forEach(t => {
-    t.addEventListener('click', e => spawnPraise(e.clientX, e.clientY));
+document.querySelectorAll('.chrono-tile').forEach((tile) => {
+    tile.addEventListener('click', (e) => spawnPraise(e.clientX, e.clientY));
+    tile.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            const r = tile.getBoundingClientRect();
+            spawnPraise(r.left + r.width / 2, r.top + r.height / 2);
+        }
+    });
 });
-document.querySelector('.hero-avatar-img').addEventListener('click', e => {
+document.getElementById('heroAvatarImg')?.addEventListener('click', (e) => {
     spawnPraise(e.clientX, e.clientY);
 });
 
 /* ══════════════════════════════════════════════════════
-   🎊 CONFETTI
+   🎊 CONFETTI (Guarded)
 ══════════════════════════════════════════════════════ */
 function fireConfetti(e) {
-    const origin = e
+    if (!hasConfetti) return;
+    const origin = (e && typeof e.clientX === 'number' && typeof e.clientY === 'number' && (e.clientX || e.clientY))
         ? { x: e.clientX / innerWidth, y: e.clientY / innerHeight }
         : { x: 0.5, y: 0.6 };
-    const colors = ['#d4af37','#c9965a','#c4526e','#f7a8b8','#ffffff','#fde047'];
+    const colors = ['#d4af37', '#c9965a', '#c4526e', '#f7a8b8', '#ffffff', '#fde047'];
     const defaults = { origin, colors };
-    const fire = (ratio, opts) => confetti(Object.assign({}, defaults, opts, { particleCount: Math.floor(260 * ratio) }));
+    const fire = (ratio, opts) => confetti(Object.assign({}, defaults, opts, { particleCount: Math.floor(240 * ratio) }));
     fire(0.25, { spread: 30, startVelocity: 55 });
     fire(0.2,  { spread: 60 });
     fire(0.35, { spread: 100, decay: 0.91, scalar: 0.8 });
     fire(0.1,  { spread: 120, startVelocity: 22, decay: 0.93, scalar: 1.2 });
     fire(0.1,  { spread: 120, startVelocity: 48 });
 }
-
-/* ══════════════════════════════════════════════════════
-   🧹 CLEANUP ON VISIBILITY CHANGE
-══════════════════════════════════════════════════════ */
-document.addEventListener('visibilitychange', () => {
-    if (document.hidden && audioPlaying) {
-        audio.pause();
-        updateAudioUI(false);
-    }
-});
 </script>
 </body>
 </html>
